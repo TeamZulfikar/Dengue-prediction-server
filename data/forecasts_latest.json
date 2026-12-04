@@ -1,0 +1,3211 @@
+{
+  "generated_at": "2026-11-27T16:57:05.634955+00:00",
+  "blend_weights": {
+    "gbm": 0.5,
+    "persistence": 0.5
+  },
+  "latest_week": "2026-11-16",
+  "latest_observed_week": "2026-11-09",
+  "districts": [
+    {
+      "district": "Bagerhat",
+      "division": "Khulna",
+      "lat": 22.66,
+      "lon": 89.79,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 135.0,
+      "pred_gbm": 107.1,
+      "pred_persist": 135.0,
+      "pred_blend": 121.1,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 31.6,
+          "log_shap": 2.0749
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 7.4,
+          "log_shap": 0.4829
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 3.2,
+          "log_shap": 0.2123
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.7,
+          "log_shap": 0.1784
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.0716
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.0562
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.0414
+        }
+      ]
+    },
+    {
+      "district": "Bandarban",
+      "division": "Chattogram",
+      "lat": 22.2,
+      "lon": 92.22,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 72.0,
+      "pred_gbm": 57.3,
+      "pred_persist": 72.0,
+      "pred_blend": 64.6,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 15.4,
+          "log_shap": 1.6511
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.5,
+          "log_shap": 0.3799
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.8,
+          "log_shap": 0.1885
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.3,
+          "log_shap": 0.1404
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
+          "impact": 0.9,
+          "log_shap": -0.1011
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.0771
+        },
+        {
+          "label": "latitude (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.0702
+        }
+      ]
+    },
+    {
+      "district": "Barguna",
+      "division": "Barishal",
+      "lat": 22.6,
+      "lon": 90.13,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 220.0,
+      "pred_gbm": 182.9,
+      "pred_persist": 220.0,
+      "pred_blend": 201.5,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 56.5,
+          "log_shap": 2.4779
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 9.9,
+          "log_shap": 0.4335
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 5.8,
+          "log_shap": 0.2538
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.3,
+          "log_shap": 0.1869
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.9,
+          "log_shap": 0.0822
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.6,
+          "log_shap": 0.0697
+        },
+        {
+          "label": "latitude (বাড়িয়েছে)",
+          "impact": 1.3,
+          "log_shap": 0.0555
+        }
+      ]
+    },
+    {
+      "district": "Barishal",
+      "division": "Barishal",
+      "lat": 22.7,
+      "lon": 90.37,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 386.0,
+      "pred_gbm": 323.6,
+      "pred_persist": 386.0,
+      "pred_blend": 354.8,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 100.9,
+          "log_shap": 2.8058
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 15.4,
+          "log_shap": 0.4278
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 10.4,
+          "log_shap": 0.2887
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 8.3,
+          "log_shap": 0.2303
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 5.1,
+          "log_shap": 0.142
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 2.8,
+          "log_shap": 0.0787
+        },
+        {
+          "label": "৩ বছরের গড় মাত্রা (বাড়িয়েছে)",
+          "impact": 2.2,
+          "log_shap": 0.061
+        }
+      ]
+    },
+    {
+      "district": "Bhola",
+      "division": "Barishal",
+      "lat": 22.68,
+      "lon": 90.65,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 80.0,
+      "pred_gbm": 71.4,
+      "pred_persist": 80.0,
+      "pred_blend": 75.7,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 20.9,
+          "log_shap": 1.7399
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.7,
+          "log_shap": 0.3945
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 2.2,
+          "log_shap": 0.1821
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.8,
+          "log_shap": 0.1514
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.0745
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.0573
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 0.5,
+          "log_shap": 0.0393
+        }
+      ]
+    },
+    {
+      "district": "Bogura",
+      "division": "Rajshahi",
+      "lat": 24.85,
+      "lon": 89.37,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 231.0,
+      "pred_gbm": 184.6,
+      "pred_persist": 231.0,
+      "pred_blend": 207.8,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 56.7,
+          "log_shap": 2.5117
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 10.4,
+          "log_shap": 0.4605
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 5.7,
+          "log_shap": 0.252
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.2,
+          "log_shap": 0.188
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.6,
+          "log_shap": 0.0711
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 1.6,
+          "log_shap": 0.0707
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 1.4,
+          "log_shap": -0.0633
+        }
+      ]
+    },
+    {
+      "district": "Brahmanbaria",
+      "division": "Chattogram",
+      "lat": 23.96,
+      "lon": 91.11,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 94.0,
+      "pred_gbm": 72.3,
+      "pred_persist": 94.0,
+      "pred_blend": 83.1,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 21.1,
+          "log_shap": 1.8544
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.4,
+          "log_shap": 0.386
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 2.0,
+          "log_shap": 0.1786
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.1504
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.0668
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.0545
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.5,
+          "log_shap": -0.041
+        }
+      ]
+    },
+    {
+      "district": "Chandpur",
+      "division": "Chattogram",
+      "lat": 23.23,
+      "lon": 90.65,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 192.0,
+      "pred_gbm": 183.6,
+      "pred_persist": 192.0,
+      "pred_blend": 187.8,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 55.9,
+          "log_shap": 2.4022
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 11.2,
+          "log_shap": 0.4803
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 5.5,
+          "log_shap": 0.2365
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.5,
+          "log_shap": 0.194
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.9,
+          "log_shap": 0.0812
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.5,
+          "log_shap": 0.0626
+        },
+        {
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.0456
+        }
+      ]
+    },
+    {
+      "district": "Chapainawabganj",
+      "division": "Rajshahi",
+      "lat": 24.6,
+      "lon": 88.27,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 329.0,
+      "pred_gbm": 272.4,
+      "pred_persist": 329.0,
+      "pred_blend": 300.7,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 85.3,
+          "log_shap": 2.7114
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 15.7,
+          "log_shap": 0.4985
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 9.3,
+          "log_shap": 0.2962
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 6.0,
+          "log_shap": 0.1892
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 2.2,
+          "log_shap": 0.0709
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 2.2,
+          "log_shap": 0.0706
+        },
+        {
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.5,
+          "log_shap": 0.0461
+        }
+      ]
+    },
+    {
+      "district": "Chattogram",
+      "division": "Chattogram",
+      "lat": 22.36,
+      "lon": 91.78,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 504.0,
+      "pred_gbm": 413.6,
+      "pred_persist": 504.0,
+      "pred_blend": 458.8,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 130.9,
+          "log_shap": 3.0311
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 17.5,
+          "log_shap": 0.4061
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 12.7,
+          "log_shap": 0.2946
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 8.3,
+          "log_shap": 0.1921
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 8.0,
+          "log_shap": 0.1848
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (বাড়িয়েছে)",
+          "impact": 5.5,
+          "log_shap": 0.1274
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 3.3,
+          "log_shap": 0.0773
+        }
+      ]
+    },
+    {
+      "district": "Chuadanga",
+      "division": "Khulna",
+      "lat": 23.64,
+      "lon": 88.88,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 19.0,
+      "pred_gbm": 21.1,
+      "pred_persist": 19.0,
+      "pred_blend": 20.1,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 4.0,
+          "log_shap": 0.7894
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.0,
+          "log_shap": 0.3861
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.1114
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.5,
+          "log_shap": -0.1036
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0711
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0698
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0625
+        }
+      ]
+    },
+    {
+      "district": "Coxs_Bazar",
+      "division": "Chattogram",
+      "lat": 21.44,
+      "lon": 92.01,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 240.0,
+      "pred_gbm": 195.3,
+      "pred_persist": 240.0,
+      "pred_blend": 217.6,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 60.2,
+          "log_shap": 2.5465
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 10.0,
+          "log_shap": 0.4251
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 6.1,
+          "log_shap": 0.2594
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.5,
+          "log_shap": 0.1911
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.8,
+          "log_shap": 0.0764
+        },
+        {
+          "label": "latitude (বাড়িয়েছে)",
+          "impact": 1.6,
+          "log_shap": 0.0669
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.5,
+          "log_shap": 0.0616
+        }
+      ]
+    },
+    {
+      "district": "Cumilla",
+      "division": "Chattogram",
+      "lat": 23.46,
+      "lon": 91.18,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 215.0,
+      "pred_gbm": 195.6,
+      "pred_persist": 215.0,
+      "pred_blend": 205.3,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 59.4,
+          "log_shap": 2.4538
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 10.0,
+          "log_shap": 0.4135
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 6.0,
+          "log_shap": 0.2461
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.8,
+          "log_shap": 0.1992
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (বাড়িয়েছে)",
+          "impact": 2.9,
+          "log_shap": 0.119
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 2.1,
+          "log_shap": 0.0876
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.0699
+        }
+      ]
+    },
+    {
+      "district": "Dhaka",
+      "division": "Dhaka",
+      "lat": 23.81,
+      "lon": 90.41,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 2504.0,
+      "pred_gbm": 2763.7,
+      "pred_persist": 2504.0,
+      "pred_blend": 2633.9,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 903.1,
+          "log_shap": 4.4518
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 111.1,
+          "log_shap": 0.5478
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 93.1,
+          "log_shap": 0.4589
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 44.0,
+          "log_shap": 0.2171
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 41.3,
+          "log_shap": 0.2035
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (বাড়িয়েছে)",
+          "impact": 34.5,
+          "log_shap": 0.1702
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 21.4,
+          "log_shap": 0.1057
+        }
+      ]
+    },
+    {
+      "district": "Dinajpur",
+      "division": "Rangpur",
+      "lat": 25.62,
+      "lon": 88.64,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 122.0,
+      "pred_gbm": 64.0,
+      "pred_persist": 122.0,
+      "pred_blend": 93.0,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 19.9,
+          "log_shap": 2.0052
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.6,
+          "log_shap": 0.2641
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 2.2,
+          "log_shap": 0.2196
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.1667
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.0643
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.0563
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
+          "impact": 0.5,
+          "log_shap": -0.0468
+        }
+      ]
+    },
+    {
+      "district": "Faridpur",
+      "division": "Dhaka",
+      "lat": 23.6,
+      "lon": 89.83,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 409.0,
+      "pred_gbm": 249.0,
+      "pred_persist": 409.0,
+      "pred_blend": 329.0,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 75.0,
+          "log_shap": 2.7687
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 12.5,
+          "log_shap": 0.4611
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 7.8,
+          "log_shap": 0.2884
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 5.7,
+          "log_shap": 0.2089
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 3.0,
+          "log_shap": 0.1091
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 2.4,
+          "log_shap": 0.0868
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.9,
+          "log_shap": 0.0704
+        }
+      ]
+    },
+    {
+      "district": "Feni",
+      "division": "Chattogram",
+      "lat": 23.02,
+      "lon": 91.4,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 121.0,
+      "pred_gbm": 91.3,
+      "pred_persist": 121.0,
+      "pred_blend": 106.2,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 27.0,
+          "log_shap": 1.993
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 5.9,
+          "log_shap": 0.4375
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 2.8,
+          "log_shap": 0.2052
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.6,
+          "log_shap": 0.1883
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.0708
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.044
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 0.5,
+          "log_shap": -0.0379
+        }
+      ]
+    },
+    {
+      "district": "Gaibandha",
+      "division": "Rangpur",
+      "lat": 25.33,
+      "lon": 89.55,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 73.0,
+      "pred_gbm": 42.7,
+      "pred_persist": 73.0,
+      "pred_blend": 57.9,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 12.1,
+          "log_shap": 1.6149
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.1,
+          "log_shap": 0.2846
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.4,
+          "log_shap": 0.184
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.1262
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0551
+        },
+        {
+          "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0544
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0516
+        }
+      ]
+    },
+    {
+      "district": "Gazipur",
+      "division": "Dhaka",
+      "lat": 24.0,
+      "lon": 90.42,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 636.0,
+      "pred_gbm": 527.1,
+      "pred_persist": 636.0,
+      "pred_blend": 581.6,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 164.4,
+          "log_shap": 3.1155
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 23.3,
+          "log_shap": 0.4409
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 15.1,
+          "log_shap": 0.2871
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 11.3,
+          "log_shap": 0.2148
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 10.2,
+          "log_shap": 0.1929
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 5.5,
+          "log_shap": 0.1046
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 4.0,
+          "log_shap": 0.0753
+        }
+      ]
+    },
+    {
+      "district": "Gopalganj",
+      "division": "Dhaka",
+      "lat": 23.01,
+      "lon": 89.83,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 184.0,
+      "pred_gbm": 127.9,
+      "pred_persist": 184.0,
+      "pred_blend": 155.9,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 36.8,
+          "log_shap": 2.2598
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 7.0,
+          "log_shap": 0.4291
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 3.3,
+          "log_shap": 0.2041
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.3,
+          "log_shap": 0.2022
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 2.2,
+          "log_shap": 0.1375
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 1.2,
+          "log_shap": -0.0722
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.0653
+        }
+      ]
+    },
+    {
+      "district": "Habiganj",
+      "division": "Sylhet",
+      "lat": 24.38,
+      "lon": 91.42,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 32.0,
+      "pred_gbm": 21.8,
+      "pred_persist": 32.0,
+      "pred_blend": 26.9,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 5.5,
+          "log_shap": 1.1047
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.4,
+          "log_shap": 0.286
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.1324
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0892
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0751
+        },
+        {
+          "label": "শহরাঞ্চলের হার (%) (কমিয়েছে)",
+          "impact": 0.2,
+          "log_shap": -0.0482
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.2,
+          "log_shap": 0.0446
+        }
+      ]
+    },
+    {
+      "district": "Jamalpur",
+      "division": "Mymensingh",
+      "lat": 24.92,
+      "lon": 89.94,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 78.0,
+      "pred_gbm": 57.3,
+      "pred_persist": 78.0,
+      "pred_blend": 67.6,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 16.2,
+          "log_shap": 1.6704
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.4,
+          "log_shap": 0.3476
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.1736
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.1104
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.5,
+          "log_shap": 0.0567
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 0.5,
+          "log_shap": -0.0551
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0428
+        }
+      ]
+    },
+    {
+      "district": "Jashore",
+      "division": "Khulna",
+      "lat": 23.17,
+      "lon": 89.21,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 191.0,
+      "pred_gbm": 169.5,
+      "pred_persist": 191.0,
+      "pred_blend": 180.3,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 51.3,
+          "log_shap": 2.3486
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 9.4,
+          "log_shap": 0.4322
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 5.0,
+          "log_shap": 0.229
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.9,
+          "log_shap": 0.1793
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.9,
+          "log_shap": 0.0856
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.5,
+          "log_shap": 0.0667
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 1.2,
+          "log_shap": 0.0543
+        }
+      ]
+    },
+    {
+      "district": "Jhalokathi",
+      "division": "Barishal",
+      "lat": 22.64,
+      "lon": 90.21,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 88.0,
+      "pred_gbm": 67.1,
+      "pred_persist": 88.0,
+      "pred_blend": 77.5,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 18.3,
+          "log_shap": 1.7875
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.4,
+          "log_shap": 0.4259
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.9,
+          "log_shap": 0.1889
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.8,
+          "log_shap": 0.1749
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
+          "impact": 1.1,
+          "log_shap": -0.108
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.0738
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.5,
+          "log_shap": 0.0474
+        }
+      ]
+    },
+    {
+      "district": "Jhenaidah",
+      "division": "Khulna",
+      "lat": 23.54,
+      "lon": 89.17,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 78.0,
+      "pred_gbm": 71.8,
+      "pred_persist": 78.0,
+      "pred_blend": 74.9,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 19.7,
+          "log_shap": 1.6896
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 5.0,
+          "log_shap": 0.4306
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 2.1,
+          "log_shap": 0.1778
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.6,
+          "log_shap": 0.1395
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.0697
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.0611
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.0583
+        }
+      ]
+    },
+    {
+      "district": "Joypurhat",
+      "division": "Rajshahi",
+      "lat": 25.1,
+      "lon": 89.01,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 28.0,
+      "pred_gbm": 16.9,
+      "pred_persist": 28.0,
+      "pred_blend": 22.4,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 3.7,
+          "log_shap": 0.8707
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.1546
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0995
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.091
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0875
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0836
+        },
+        {
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.2,
+          "log_shap": 0.0554
+        }
+      ]
+    },
+    {
+      "district": "Khagrachhari",
+      "division": "Chattogram",
+      "lat": 23.12,
+      "lon": 91.98,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 62.0,
+      "pred_gbm": 35.4,
+      "pred_persist": 62.0,
+      "pred_blend": 48.7,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 9.6,
+          "log_shap": 1.4714
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.9,
+          "log_shap": 0.2911
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.2,
+          "log_shap": 0.1772
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.1002
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.091
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
+          "impact": 0.5,
+          "log_shap": -0.0833
+        },
+        {
+          "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0603
+        }
+      ]
+    },
+    {
+      "district": "Khulna",
+      "division": "Khulna",
+      "lat": 22.85,
+      "lon": 89.54,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 676.0,
+      "pred_gbm": 562.7,
+      "pred_persist": 676.0,
+      "pred_blend": 619.3,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 180.3,
+          "log_shap": 3.2009
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 27.0,
+          "log_shap": 0.4801
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 17.3,
+          "log_shap": 0.3076
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 11.9,
+          "log_shap": 0.2115
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 10.5,
+          "log_shap": 0.1867
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 4.3,
+          "log_shap": 0.0767
+        },
+        {
+          "label": "৩ বছরের গড় মাত্রা (বাড়িয়েছে)",
+          "impact": 3.8,
+          "log_shap": 0.0667
+        }
+      ]
+    },
+    {
+      "district": "Kishoreganj",
+      "division": "Dhaka",
+      "lat": 24.43,
+      "lon": 90.78,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 167.0,
+      "pred_gbm": 130.9,
+      "pred_persist": 167.0,
+      "pred_blend": 149.0,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 36.9,
+          "log_shap": 2.1577
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 7.8,
+          "log_shap": 0.4535
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.6,
+          "log_shap": 0.2093
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 3.5,
+          "log_shap": 0.207
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 2.0,
+          "log_shap": 0.117
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.0662
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.0608
+        }
+      ]
+    },
+    {
+      "district": "Kurigram",
+      "division": "Rangpur",
+      "lat": 25.81,
+      "lon": 89.65,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 9.0,
+      "pred_gbm": 6.2,
+      "pred_persist": 9.0,
+      "pred_blend": 7.6,
+      "risk_level": "low",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.3539
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.1189
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (কমিয়েছে)",
+          "impact": 0.2,
+          "log_shap": -0.0977
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
+          "impact": 0.2,
+          "log_shap": -0.0695
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 0.1,
+          "log_shap": -0.0569
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.1,
+          "log_shap": 0.0547
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.1,
+          "log_shap": 0.054
+        }
+      ]
+    },
+    {
+      "district": "Kushtia",
+      "division": "Khulna",
+      "lat": 23.9,
+      "lon": 89.12,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 111.0,
+      "pred_gbm": 102.9,
+      "pred_persist": 111.0,
+      "pred_blend": 106.9,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 30.4,
+          "log_shap": 1.971
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 6.4,
+          "log_shap": 0.4146
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 3.1,
+          "log_shap": 0.2031
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.4,
+          "log_shap": 0.1554
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.2,
+          "log_shap": 0.0791
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.0745
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.0557
+        }
+      ]
+    },
+    {
+      "district": "Lakshmipur",
+      "division": "Chattogram",
+      "lat": 22.94,
+      "lon": 90.83,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 66.0,
+      "pred_gbm": 38.1,
+      "pred_persist": 66.0,
+      "pred_blend": 52.0,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 11.1,
+          "log_shap": 1.525
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.8,
+          "log_shap": 0.249
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.4,
+          "log_shap": 0.1883
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.1058
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.0898
+        },
+        {
+          "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.5,
+          "log_shap": -0.0664
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0524
+        }
+      ]
+    },
+    {
+      "district": "Lalmonirhat",
+      "division": "Rangpur",
+      "lat": 25.91,
+      "lon": 89.45,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 22.0,
+      "pred_gbm": 16.0,
+      "pred_persist": 22.0,
+      "pred_blend": 19.0,
+      "risk_level": "low",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 3.0,
+          "log_shap": 0.8039
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.3,
+          "log_shap": 0.34
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.5,
+          "log_shap": 0.1252
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.1073
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0908
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0793
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.2,
+          "log_shap": 0.0606
+        }
+      ]
+    },
+    {
+      "district": "Madaripur",
+      "division": "Dhaka",
+      "lat": 23.16,
+      "lon": 90.21,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 173.0,
+      "pred_gbm": 133.0,
+      "pred_persist": 173.0,
+      "pred_blend": 153.0,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 38.0,
+          "log_shap": 2.1648
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 6.9,
+          "log_shap": 0.3911
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 3.6,
+          "log_shap": 0.2073
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.4,
+          "log_shap": 0.1956
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 2.2,
+          "log_shap": 0.1253
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.3,
+          "log_shap": 0.0723
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.0544
+        }
+      ]
+    },
+    {
+      "district": "Magura",
+      "division": "Khulna",
+      "lat": 23.49,
+      "lon": 89.42,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 53.0,
+      "pred_gbm": 29.8,
+      "pred_persist": 53.0,
+      "pred_blend": 41.4,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 8.0,
+          "log_shap": 1.3431
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.2826
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.1375
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.1013
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.0951
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0553
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.048
+        }
+      ]
+    },
+    {
+      "district": "Manikganj",
+      "division": "Dhaka",
+      "lat": 23.86,
+      "lon": 90.0,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 274.0,
+      "pred_gbm": 228.0,
+      "pred_persist": 274.0,
+      "pred_blend": 251.0,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 66.0,
+          "log_shap": 2.4338
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 12.5,
+          "log_shap": 0.4616
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 6.3,
+          "log_shap": 0.2335
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 5.8,
+          "log_shap": 0.2125
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.5,
+          "log_shap": 0.1659
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 2.9,
+          "log_shap": 0.1086
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 2.0,
+          "log_shap": 0.0743
+        }
+      ]
+    },
+    {
+      "district": "Meherpur",
+      "division": "Khulna",
+      "lat": 23.76,
+      "lon": 88.63,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 77.0,
+      "pred_gbm": 54.6,
+      "pred_persist": 77.0,
+      "pred_blend": 65.8,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 14.5,
+          "log_shap": 1.609
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.4,
+          "log_shap": 0.3794
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.6,
+          "log_shap": 0.1813
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.4,
+          "log_shap": 0.1557
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.8,
+          "log_shap": -0.0856
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.0781
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.0646
+        }
+      ]
+    },
+    {
+      "district": "Moulvibazar",
+      "division": "Sylhet",
+      "lat": 24.48,
+      "lon": 91.77,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 1.0,
+      "pred_gbm": 2.2,
+      "pred_persist": 1.0,
+      "pred_blend": 1.6,
+      "risk_level": "low",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.6773
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.2,
+          "log_shap": 0.3004
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.1,
+          "log_shap": -0.1013
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.1,
+          "log_shap": 0.0811
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.0,
+          "log_shap": 0.0803
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (কমিয়েছে)",
+          "impact": 0.0,
+          "log_shap": -0.0719
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (কমিয়েছে)",
+          "impact": 0.0,
+          "log_shap": -0.061
+        }
+      ]
+    },
+    {
+      "district": "Munshiganj",
+      "division": "Dhaka",
+      "lat": 23.54,
+      "lon": 90.53,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 110.0,
+      "pred_gbm": 72.4,
+      "pred_persist": 110.0,
+      "pred_blend": 91.2,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 20.1,
+          "log_shap": 1.8247
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.7,
+          "log_shap": 0.3377
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 2.0,
+          "log_shap": 0.1836
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.1578
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 1.5,
+          "log_shap": 0.1369
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.0585
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.0585
+        }
+      ]
+    },
+    {
+      "district": "Mymensingh",
+      "division": "Mymensingh",
+      "lat": 24.75,
+      "lon": 90.4,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 377.0,
+      "pred_gbm": 338.8,
+      "pred_persist": 377.0,
+      "pred_blend": 357.9,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 106.7,
+          "log_shap": 2.831
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 18.8,
+          "log_shap": 0.4979
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 11.6,
+          "log_shap": 0.3086
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 6.7,
+          "log_shap": 0.1767
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (বাড়িয়েছে)",
+          "impact": 3.2,
+          "log_shap": 0.085
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 3.2,
+          "log_shap": 0.0848
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 3.1,
+          "log_shap": 0.0814
+        }
+      ]
+    },
+    {
+      "district": "Naogaon",
+      "division": "Rajshahi",
+      "lat": 24.8,
+      "lon": 88.75,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 58.0,
+      "pred_gbm": 39.9,
+      "pred_persist": 58.0,
+      "pred_blend": 48.9,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 10.4,
+          "log_shap": 1.4399
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.0,
+          "log_shap": 0.2707
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.2,
+          "log_shap": 0.1633
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.1307
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.0982
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.5,
+          "log_shap": 0.0695
+        },
+        {
+          "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0588
+        }
+      ]
+    },
+    {
+      "district": "Narail",
+      "division": "Khulna",
+      "lat": 23.17,
+      "lon": 89.51,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 34.0,
+      "pred_gbm": 31.4,
+      "pred_persist": 34.0,
+      "pred_blend": 32.7,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 7.2,
+          "log_shap": 1.0988
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.3,
+          "log_shap": 0.3489
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.1587
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.1155
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.1029
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0541
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0501
+        }
+      ]
+    },
+    {
+      "district": "Narayanganj",
+      "division": "Dhaka",
+      "lat": 23.62,
+      "lon": 90.5,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 278.0,
+      "pred_gbm": 234.3,
+      "pred_persist": 278.0,
+      "pred_blend": 256.2,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 68.3,
+          "log_shap": 2.4779
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 12.9,
+          "log_shap": 0.4662
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 7.0,
+          "log_shap": 0.2553
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 6.1,
+          "log_shap": 0.2214
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 3.3,
+          "log_shap": 0.1179
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 2.7,
+          "log_shap": 0.097
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 2.0,
+          "log_shap": 0.0721
+        }
+      ]
+    },
+    {
+      "district": "Narsingdi",
+      "division": "Dhaka",
+      "lat": 23.92,
+      "lon": 90.72,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 202.0,
+      "pred_gbm": 185.9,
+      "pred_persist": 202.0,
+      "pred_blend": 194.0,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 53.9,
+          "log_shap": 2.3308
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 10.7,
+          "log_shap": 0.4631
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 5.0,
+          "log_shap": 0.216
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.9,
+          "log_shap": 0.2096
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 2.9,
+          "log_shap": 0.1265
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.0743
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.0727
+        }
+      ]
+    },
+    {
+      "district": "Natore",
+      "division": "Rajshahi",
+      "lat": 24.41,
+      "lon": 88.98,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 37.0,
+      "pred_gbm": 32.1,
+      "pred_persist": 37.0,
+      "pred_blend": 34.6,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 7.8,
+          "log_shap": 1.1655
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.8,
+          "log_shap": 0.2676
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.1204
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.1165
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.0938
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.5,
+          "log_shap": 0.0797
+        },
+        {
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0496
+        }
+      ]
+    },
+    {
+      "district": "Netrokona",
+      "division": "Mymensingh",
+      "lat": 24.88,
+      "lon": 90.73,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 51.0,
+      "pred_gbm": 45.3,
+      "pred_persist": 51.0,
+      "pred_blend": 48.1,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 11.6,
+          "log_shap": 1.4154
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.4,
+          "log_shap": 0.4086
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.1376
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.1347
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.9,
+          "log_shap": -0.1084
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.0674
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0485
+        }
+      ]
+    },
+    {
+      "district": "Nilphamari",
+      "division": "Rangpur",
+      "lat": 25.93,
+      "lon": 88.85,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 16.0,
+      "pred_gbm": 14.2,
+      "pred_persist": 16.0,
+      "pred_blend": 15.1,
+      "risk_level": "low",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 2.6,
+          "log_shap": 0.7571
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.4,
+          "log_shap": 0.4061
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.1007
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0873
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0841
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.2,
+          "log_shap": 0.071
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
+          "impact": 0.2,
+          "log_shap": -0.0648
+        }
+      ]
+    },
+    {
+      "district": "Noakhali",
+      "division": "Chattogram",
+      "lat": 22.82,
+      "lon": 91.1,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 172.0,
+      "pred_gbm": 120.5,
+      "pred_persist": 172.0,
+      "pred_blend": 146.3,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 36.7,
+          "log_shap": 2.2588
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 7.0,
+          "log_shap": 0.4292
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.7,
+          "log_shap": 0.2288
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 3.7,
+          "log_shap": 0.2255
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.2,
+          "log_shap": 0.0708
+        },
+        {
+          "label": "শহরাঞ্চলের হার (%) (কমিয়েছে)",
+          "impact": 0.8,
+          "log_shap": -0.0475
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.0464
+        }
+      ]
+    },
+    {
+      "district": "Pabna",
+      "division": "Rajshahi",
+      "lat": 24.01,
+      "lon": 89.24,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 73.0,
+      "pred_gbm": 72.7,
+      "pred_persist": 73.0,
+      "pred_blend": 72.9,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 19.6,
+          "log_shap": 1.632
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.8,
+          "log_shap": 0.402
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 2.1,
+          "log_shap": 0.1785
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.1407
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.0736
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.0609
+        },
+        {
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.0564
+        }
+      ]
+    },
+    {
+      "district": "Panchagarh",
+      "division": "Rangpur",
+      "lat": 26.34,
+      "lon": 88.56,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 70.0,
+      "pred_gbm": 28.2,
+      "pred_persist": 70.0,
+      "pred_blend": 49.1,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 8.0,
+          "log_shap": 1.65
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.6,
+          "log_shap": 0.3375
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.1977
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0842
+        },
+        {
+          "label": "শহরাঞ্চলের হার (%) (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0665
+        },
+        {
+          "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0622
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0595
+        }
+      ]
+    },
+    {
+      "district": "Patuakhali",
+      "division": "Barishal",
+      "lat": 22.36,
+      "lon": 90.33,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 300.0,
+      "pred_gbm": 202.9,
+      "pred_persist": 300.0,
+      "pred_blend": 251.5,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 63.1,
+          "log_shap": 2.5917
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 10.2,
+          "log_shap": 0.421
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 6.5,
+          "log_shap": 0.2682
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.8,
+          "log_shap": 0.1973
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 2.0,
+          "log_shap": 0.0802
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.8,
+          "log_shap": 0.0737
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.0448
+        }
+      ]
+    },
+    {
+      "district": "Pirojpur",
+      "division": "Barishal",
+      "lat": 22.58,
+      "lon": 89.98,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 383.0,
+      "pred_gbm": 292.6,
+      "pred_persist": 383.0,
+      "pred_blend": 337.8,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 92.6,
+          "log_shap": 2.8368
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 16.6,
+          "log_shap": 0.5094
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 9.9,
+          "log_shap": 0.3044
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 6.0,
+          "log_shap": 0.1844
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 2.8,
+          "log_shap": 0.0852
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 2.5,
+          "log_shap": 0.0774
+        },
+        {
+          "label": "latitude (বাড়িয়েছে)",
+          "impact": 1.5,
+          "log_shap": 0.0464
+        }
+      ]
+    },
+    {
+      "district": "Rajbari",
+      "division": "Dhaka",
+      "lat": 23.76,
+      "lon": 89.64,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 57.0,
+      "pred_gbm": 47.7,
+      "pred_persist": 57.0,
+      "pred_blend": 52.4,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 11.6,
+          "log_shap": 1.3981
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.5,
+          "log_shap": 0.2965
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 1.3,
+          "log_shap": 0.1577
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.2,
+          "log_shap": 0.147
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.1328
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.8,
+          "log_shap": -0.098
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0522
+        }
+      ]
+    },
+    {
+      "district": "Rajshahi",
+      "division": "Rajshahi",
+      "lat": 24.37,
+      "lon": 88.6,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 293.0,
+      "pred_gbm": 262.7,
+      "pred_persist": 293.0,
+      "pred_blend": 277.9,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 79.2,
+          "log_shap": 2.57
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 14.5,
+          "log_shap": 0.4699
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 8.3,
+          "log_shap": 0.2706
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 5.2,
+          "log_shap": 0.1675
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 3.6,
+          "log_shap": 0.1154
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 2.3,
+          "log_shap": 0.0743
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 2.1,
+          "log_shap": 0.067
+        }
+      ]
+    },
+    {
+      "district": "Rangamati",
+      "division": "Chattogram",
+      "lat": 22.65,
+      "lon": 92.18,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 73.0,
+      "pred_gbm": 37.9,
+      "pred_persist": 73.0,
+      "pred_blend": 55.5,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 10.3,
+          "log_shap": 1.6465
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.8,
+          "log_shap": 0.2911
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.177
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.1489
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
+          "impact": 0.8,
+          "log_shap": -0.1311
+        },
+        {
+          "label": "log_area (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.1165
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0536
+        }
+      ]
+    },
+    {
+      "district": "Rangpur",
+      "division": "Rangpur",
+      "lat": 25.74,
+      "lon": 89.28,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 194.0,
+      "pred_gbm": 116.4,
+      "pred_persist": 194.0,
+      "pred_blend": 155.2,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 36.6,
+          "log_shap": 2.4182
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 6.4,
+          "log_shap": 0.4224
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 3.7,
+          "log_shap": 0.2448
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.4,
+          "log_shap": 0.1568
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 1.0,
+          "log_shap": -0.0672
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
+          "impact": 0.9,
+          "log_shap": -0.061
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.0566
+        }
+      ]
+    },
+    {
+      "district": "Satkhira",
+      "division": "Khulna",
+      "lat": 22.72,
+      "lon": 89.08,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 116.0,
+      "pred_gbm": 95.2,
+      "pred_persist": 116.0,
+      "pred_blend": 105.6,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 28.4,
+          "log_shap": 2.0016
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 5.8,
+          "log_shap": 0.4065
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 2.9,
+          "log_shap": 0.2056
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.5,
+          "log_shap": 0.1769
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.0721
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.0598
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.8,
+          "log_shap": -0.0588
+        }
+      ]
+    },
+    {
+      "district": "Shariatpur",
+      "division": "Dhaka",
+      "lat": 23.21,
+      "lon": 90.35,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 60.0,
+      "pred_gbm": 36.7,
+      "pred_persist": 60.0,
+      "pred_blend": 48.3,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 9.4,
+          "log_shap": 1.4263
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.1744
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.1661
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.1506
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.14
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.0881
+        },
+        {
+          "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0629
+        }
+      ]
+    },
+    {
+      "district": "Sherpur",
+      "division": "Mymensingh",
+      "lat": 25.02,
+      "lon": 90.02,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 56.0,
+      "pred_gbm": 35.5,
+      "pred_persist": 56.0,
+      "pred_blend": 45.8,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 9.2,
+          "log_shap": 1.3883
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.1,
+          "log_shap": 0.3105
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.1322
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.1291
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.0852
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0471
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0438
+        }
+      ]
+    },
+    {
+      "district": "Sirajganj",
+      "division": "Rajshahi",
+      "lat": 24.45,
+      "lon": 89.71,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 226.0,
+      "pred_gbm": 189.7,
+      "pred_persist": 226.0,
+      "pred_blend": 207.8,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 58.5,
+          "log_shap": 2.4702
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 10.1,
+          "log_shap": 0.425
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 5.9,
+          "log_shap": 0.2492
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.6,
+          "log_shap": 0.194
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 1.7,
+          "log_shap": 0.071
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.3,
+          "log_shap": 0.0562
+        },
+        {
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.3,
+          "log_shap": 0.0555
+        }
+      ]
+    },
+    {
+      "district": "Sunamganj",
+      "division": "Sylhet",
+      "lat": 25.07,
+      "lon": 91.4,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 20.0,
+      "pred_gbm": 9.5,
+      "pred_persist": 20.0,
+      "pred_blend": 14.8,
+      "risk_level": "low",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.9,
+          "log_shap": 0.673
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.2401
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.1004
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0915
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.2,
+          "log_shap": 0.0642
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
+          "impact": 0.2,
+          "log_shap": -0.0546
+        },
+        {
+          "label": "শহরাঞ্চলের হার (%) (কমিয়েছে)",
+          "impact": 0.1,
+          "log_shap": -0.0499
+        }
+      ]
+    },
+    {
+      "district": "Sylhet",
+      "division": "Sylhet",
+      "lat": 24.9,
+      "lon": 91.87,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 45.0,
+      "pred_gbm": 33.8,
+      "pred_persist": 45.0,
+      "pred_blend": 39.4,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 8.8,
+          "log_shap": 1.2869
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 2.3,
+          "log_shap": 0.3282
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.1424
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.8,
+          "log_shap": 0.112
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.0951
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0522
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0372
+        }
+      ]
+    },
+    {
+      "district": "Tangail",
+      "division": "Dhaka",
+      "lat": 24.25,
+      "lon": 89.92,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 313.0,
+      "pred_gbm": 184.5,
+      "pred_persist": 313.0,
+      "pred_blend": 248.7,
+      "risk_level": "high",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 54.2,
+          "log_shap": 2.5006
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 9.2,
+          "log_shap": 0.4253
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 5.3,
+          "log_shap": 0.2436
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 4.7,
+          "log_shap": 0.2148
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 2.2,
+          "log_shap": 0.1013
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 2.0,
+          "log_shap": 0.0919
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.5,
+          "log_shap": 0.0702
+        }
+      ]
+    },
+    {
+      "district": "Thakurgaon",
+      "division": "Rangpur",
+      "lat": 26.03,
+      "lon": 88.45,
+      "week_start": "2026-11-16",
+      "actual_week": "2026-11-09",
+      "actual_cases": 30.0,
+      "pred_gbm": 17.3,
+      "pred_persist": 30.0,
+      "pred_blend": 23.6,
+      "risk_level": "medium",
+      "reasons": [
+        {
+          "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
+          "impact": 4.0,
+          "log_shap": 0.9516
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.215
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.1411
+        },
+        {
+          "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.1065
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0965
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0696
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.2,
+          "log_shap": 0.0388
+        }
+      ]
+    }
+  ]
+}
