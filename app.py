@@ -252,6 +252,16 @@ def _resolve_division(name: str) -> str | None:
     return lookup.get(name.strip().lower())
 
 
+@app.get("/")
+def root() -> dict[str, str]:
+    return {
+        "status": "ok",
+        "service": "Dengue Outbreak Forecasting API",
+        "health": "/health",
+        "docs": "/docs",
+    }
+
+
 @app.get("/health")
 def health() -> dict[str, Any]:
     return {
