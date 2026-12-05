@@ -30,12 +30,21 @@ DHAKA_TZ = ZoneInfo("Asia/Dhaka")
 
 
 def run_once() -> None:
-    logger.info("Starting daily refresh job (Asia/Dhaka)...")
-    got_dghs = run_scraper()
+    logger.info("Starting weekly refresh job (Asia/Dhaka)...")
+    got_dghs = run_scraper(max_days_back=7)
     got_weather = fetch_all_weather()
     if got_dghs or got_weather:
-        run_weekly_forecast()
+        payload = run_weekly_forecast()
         logger.info("Weekly forecast snapshot refreshed.")
+        try:
+            import db as pg_db
+
+            if pg_db.get_database_url():
+                pg_db.ensure_schema()
+                pg_db.upsert_weekly_forecast(payload)
+                logger.info("Weekly forecast upserted into PostgreSQL.")
+        except Exception as exc:
+            logger.warning("PostgreSQL forecast upsert skipped/failed: %s", exc)
     else:
         logger.warning("No fresh DGHS/weather data; kept existing forecasts_latest.json.")
 

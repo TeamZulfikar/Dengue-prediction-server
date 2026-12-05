@@ -146,9 +146,25 @@ class AppState:
             RATE_LIMIT_MAX_REQUESTS, RATE_LIMIT_WINDOW_SECONDS
         )
         self._forecasts_mtime: float = 0.0
+        self._last_db_check: float = 0.0
+        self.storage_backend: str = "json_file"
         self.reload()
 
     def ensure_fresh(self) -> None:
+        now = time.monotonic()
+        if os.getenv("DATABASE_URL") and now - self._last_db_check > 300.0:
+            self._last_db_check = now
+            try:
+                import db as pg_db
+
+                db_payload = pg_db.load_latest_forecast_from_db()
+                if db_payload and db_payload.get("latest_week") != self.latest_week:
+                    logger.info("Detected newer forecast in PostgreSQL; reloading state...")
+                    self.reload()
+                    return
+            except Exception as exc:
+                logger.warning("PostgreSQL freshness check failed: %s", exc)
+
         if FORECASTS_PATH.exists():
             mtime = FORECASTS_PATH.stat().st_mtime
             if mtime > self._forecasts_mtime:
@@ -156,12 +172,25 @@ class AppState:
                 self.reload()
 
     def reload(self) -> None:
-        if not FORECASTS_PATH.exists():
-            raise RuntimeError(
-                f"Missing {FORECASTS_PATH}. Run backend/jobs/weekly_forecast.py first."
-            )
-        self._forecasts_mtime = FORECASTS_PATH.stat().st_mtime
-        payload = json.loads(FORECASTS_PATH.read_text(encoding="utf-8"))
+        payload = None
+        if os.getenv("DATABASE_URL"):
+            try:
+                import db as pg_db
+
+                payload = pg_db.load_latest_forecast_from_db()
+                if payload:
+                    self.storage_backend = "postgresql"
+            except Exception as exc:
+                logger.warning("Falling back to forecasts_latest.json (DB error: %s)", exc)
+
+        if payload is None:
+            if not FORECASTS_PATH.exists():
+                raise RuntimeError(
+                    f"Missing {FORECASTS_PATH}. Run jobs/weekly_forecast.py first."
+                )
+            self._forecasts_mtime = FORECASTS_PATH.stat().st_mtime
+            payload = json.loads(FORECASTS_PATH.read_text(encoding="utf-8"))
+            self.storage_backend = "json_file"
         self.forecasts_payload: dict[str, Any] = payload
         self.latest_week: str = str(payload["latest_week"])
         self.latest_obs_week: str = str(payload["latest_observed_week"])
@@ -270,6 +299,7 @@ def health() -> dict[str, Any]:
         "model": "gbm_transfer",
         "blend": "0.5 * GBM-log(+transfer) + 0.5 * persistence",
         "precomputed": True,
+        "storage": state.storage_backend,
         "cache_entries": state.cache.size(),
         "cache_ttl_seconds": CACHE_TTL_SECONDS,
         "rate_limit_per_min": RATE_LIMIT_MAX_REQUESTS,

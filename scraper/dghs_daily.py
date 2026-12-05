@@ -289,26 +289,62 @@ def fetch_latest_dghs_pdf(max_days_back: int = 3) -> tuple[Path | None, str | No
     return None, None
 
 
-def run_scraper(test_pdf: Path | None = None, report_date: str | None = None, dry_run: bool = False) -> bool:
+def run_scraper(
+    test_pdf: Path | None = None,
+    report_date: str | None = None,
+    dry_run: bool = False,
+    max_days_back: int = 7,
+) -> bool:
+    """
+    Fetch and parse available DGHS PDFs from the last `max_days_back` days
+    (default 7 for weekly Monday refresh) and append any missing dates.
+    """
     if test_pdf is not None:
-        pdf_path = test_pdf
-        date_str = report_date or "2026-11-15"
-    else:
-        pdf_path, date_str = fetch_latest_dghs_pdf(max_days_back=3)
-        if not pdf_path or not date_str:
-            logger.error("No DGHS PDF found in the last 3 days; keeping existing data.")
+        df_new, unmatched = parse_dghs_pdf(test_pdf, report_date or "2026-11-15")
+        ok, msg = validate_parsed(df_new, unmatched)
+        if not ok:
+            logger.error("Validation failed (%s) — keeping existing data.", msg)
             return False
-
-    df_new, unmatched = parse_dghs_pdf(pdf_path, date_str)
-    ok, msg = validate_parsed(df_new, unmatched)
-    if not ok:
-        logger.error("Validation failed (%s) — keeping yesterday's data.", msg)
-        return False
-
-    logger.info("Validation passed: %s", msg)
-    if dry_run:
+        if dry_run:
+            return True
+        _save_daily_rows(df_new, report_date or "2026-11-15")
         return True
 
+    existing_dates = set()
+    if DAILY_CSV.exists():
+        existing_dates = set(pd.read_csv(DAILY_CSV, usecols=["date"])["date"].astype(str).unique())
+
+    now_dhaka = datetime.now(DHAKA_TZ).date()
+    updated_any = False
+    for offset in range(max_days_back, -1, -1):
+        target_date = now_dhaka - timedelta(days=offset)
+        date_str = target_date.strftime("%Y-%m-%d")
+        if date_str in existing_dates:
+            continue
+        ymd = target_date.strftime("%Y%m%d")
+        url = URL_PATTERN.format(ymd=ymd)
+        try:
+            resp = requests.get(url, timeout=20)
+            if resp.status_code != 200 or not resp.content.startswith(b"%PDF"):
+                logger.info("DGHS PDF unavailable (%s): HTTP %s", url, resp.status_code)
+                continue
+            tmp = Path(tempfile.gettempdir()) / f"{ymd}_dengue_all.pdf"
+            tmp.write_bytes(resp.content)
+            df_new, unmatched = parse_dghs_pdf(tmp, date_str)
+            ok, msg = validate_parsed(df_new, unmatched)
+            if not ok:
+                logger.error("Validation failed for %s (%s) — skipping.", date_str, msg)
+                continue
+            if not dry_run:
+                _save_daily_rows(df_new, date_str)
+            updated_any = True
+        except Exception as exc:
+            logger.warning("DGHS PDF fetch failed (%s): %s", url, exc)
+
+    return updated_any
+
+
+def _save_daily_rows(df_new: pd.DataFrame, date_str: str) -> None:
     if DAILY_CSV.exists():
         existing = pd.read_csv(DAILY_CSV)
         existing = existing[existing["date"] != date_str]
@@ -331,7 +367,17 @@ def run_scraper(test_pdf: Path | None = None, report_date: str | None = None, dr
         encoding="utf-8",
     )
     logger.info("Updated %s and %s (date=%s, total=%d)", DAILY_CSV.name, LAST_UPDATED_JSON.name, date_str, national_total)
-    return True
+
+    # Also persist to PostgreSQL if DATABASE_URL is configured
+    try:
+        import db as pg_db
+
+        if pg_db.get_database_url():
+            pg_db.ensure_schema()
+            pg_db.upsert_daily_df(df_new)
+            logger.info("Upserted %d daily rows for %s into PostgreSQL.", len(df_new), date_str)
+    except Exception as exc:
+        logger.warning("PostgreSQL daily upsert skipped/failed: %s", exc)
 
 
 if __name__ == "__main__":
