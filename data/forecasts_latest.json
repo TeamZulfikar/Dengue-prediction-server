@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:17:09.199944+00:00",
+  "generated_at": "2026-12-14T18:08:06.684499+00:00",
   "blend_weights": {
     "gbm": 0.5,
     "persistence": 0.5
@@ -15,45 +15,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 135.0,
-      "pred_gbm": 104.0,
+      "pred_gbm": 108.0,
       "pred_persist": 135.0,
-      "pred_blend": 119.5,
+      "pred_blend": 121.5,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 30.0,
-          "log_shap": 2.0654
+          "impact": 31.5,
+          "log_shap": 2.0702
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 6.9,
-          "log_shap": 0.4726
+          "impact": 7.1,
+          "log_shap": 0.4644
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 3.0,
-          "log_shap": 0.2098
+          "impact": 3.2,
+          "log_shap": 0.2119
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.2,
-          "log_shap": 0.1506
+          "impact": 2.3,
+          "log_shap": 0.1514
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.0,
-          "log_shap": 0.0692
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.9,
-          "log_shap": -0.0619
+          "impact": 1.1,
+          "log_shap": 0.0728
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.8,
           "log_shap": 0.0532
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.0435
         }
       ]
     },
@@ -65,45 +65,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 72.0,
-      "pred_gbm": 59.7,
+      "pred_gbm": 51.9,
       "pred_persist": 72.0,
-      "pred_blend": 65.8,
+      "pred_blend": 62.0,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 15.7,
-          "log_shap": 1.6329
+          "impact": 13.6,
+          "log_shap": 1.6187
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.7,
-          "log_shap": 0.3887
+          "impact": 3.3,
+          "log_shap": 0.3874
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.8,
-          "log_shap": 0.1833
+          "impact": 1.5,
+          "log_shap": 0.1828
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.4,
-          "log_shap": 0.1445
+          "impact": 1.2,
+          "log_shap": 0.1461
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
-          "impact": 1.0,
-          "log_shap": -0.1032
+          "impact": 0.9,
+          "log_shap": -0.102
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 0.7,
-          "log_shap": 0.0763
+          "log_shap": 0.0778
         },
         {
           "label": "latitude (বাড়িয়েছে)",
-          "impact": 0.6,
-          "log_shap": 0.0652
+          "impact": 0.5,
+          "log_shap": 0.0624
         }
       ]
     },
@@ -115,45 +115,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 220.0,
-      "pred_gbm": 175.7,
+      "pred_gbm": 183.2,
       "pred_persist": 220.0,
-      "pred_blend": 197.8,
+      "pred_blend": 201.6,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 53.9,
-          "log_shap": 2.4538
+          "impact": 56.3,
+          "log_shap": 2.4716
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 10.1,
-          "log_shap": 0.4607
+          "impact": 10.3,
+          "log_shap": 0.4512
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 5.4,
-          "log_shap": 0.2479
+          "impact": 5.8,
+          "log_shap": 0.2547
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.0,
-          "log_shap": 0.182
-        },
-        {
-          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 1.7,
-          "log_shap": 0.0756
+          "impact": 4.1,
+          "log_shap": 0.1782
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.5,
-          "log_shap": 0.068
+          "impact": 1.6,
+          "log_shap": 0.0722
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 1.4,
-          "log_shap": -0.0637
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.5,
+          "log_shap": 0.0671
+        },
+        {
+          "label": "latitude (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.0483
         }
       ]
     },
@@ -165,45 +165,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 386.0,
-      "pred_gbm": 322.6,
+      "pred_gbm": 323.1,
       "pred_persist": 386.0,
-      "pred_blend": 354.3,
+      "pred_blend": 354.6,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 100.4,
-          "log_shap": 2.7998
+          "impact": 100.1,
+          "log_shap": 2.7675
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 15.8,
-          "log_shap": 0.4411
+          "impact": 16.5,
+          "log_shap": 0.4562
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 10.3,
-          "log_shap": 0.2881
+          "impact": 10.6,
+          "log_shap": 0.2919
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 7.9,
-          "log_shap": 0.2201
+          "impact": 7.8,
+          "log_shap": 0.2166
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 5.0,
-          "log_shap": 0.1391
+          "impact": 4.9,
+          "log_shap": 0.1368
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 2.7,
-          "log_shap": 0.076
+          "impact": 2.9,
+          "log_shap": 0.0792
         },
         {
           "label": "৩ বছরের গড় মাত্রা (বাড়িয়েছে)",
-          "impact": 2.3,
-          "log_shap": 0.0647
+          "impact": 2.1,
+          "log_shap": 0.0587
         }
       ]
     },
@@ -215,45 +215,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 80.0,
-      "pred_gbm": 63.5,
+      "pred_gbm": 71.8,
       "pred_persist": 80.0,
-      "pred_blend": 71.8,
+      "pred_blend": 75.9,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 18.3,
-          "log_shap": 1.715
+          "impact": 20.5,
+          "log_shap": 1.7105
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.2,
-          "log_shap": 0.3913
+          "impact": 5.0,
+          "log_shap": 0.419
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.8,
-          "log_shap": 0.1671
+          "impact": 2.1,
+          "log_shap": 0.1776
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.6,
-          "log_shap": 0.147
+          "impact": 1.7,
+          "log_shap": 0.1435
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.7,
-          "log_shap": 0.0657
+          "impact": 0.9,
+          "log_shap": 0.0717
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 0.6,
-          "log_shap": 0.0552
+          "impact": 0.7,
+          "log_shap": 0.0563
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
           "impact": 0.5,
-          "log_shap": -0.0515
+          "log_shap": 0.039
         }
       ]
     },
@@ -265,45 +265,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 231.0,
-      "pred_gbm": 181.9,
+      "pred_gbm": 192.6,
       "pred_persist": 231.0,
-      "pred_blend": 206.4,
+      "pred_blend": 211.8,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 56.0,
-          "log_shap": 2.4985
+          "impact": 59.0,
+          "log_shap": 2.4891
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 10.1,
-          "log_shap": 0.4494
+          "impact": 10.6,
+          "log_shap": 0.4473
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 5.7,
-          "log_shap": 0.2525
+          "impact": 6.0,
+          "log_shap": 0.2543
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.1,
-          "log_shap": 0.1818
+          "impact": 4.4,
+          "log_shap": 0.187
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 1.6,
-          "log_shap": 0.0712
+          "impact": 1.7,
+          "log_shap": 0.0719
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.6,
-          "log_shap": 0.0698
+          "impact": 1.7,
+          "log_shap": 0.0715
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 1.3,
-          "log_shap": -0.0562
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.2,
+          "log_shap": 0.0516
         }
       ]
     },
@@ -315,45 +315,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 94.0,
-      "pred_gbm": 69.2,
+      "pred_gbm": 76.8,
       "pred_persist": 94.0,
-      "pred_blend": 81.6,
+      "pred_blend": 85.4,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 20.0,
-          "log_shap": 1.8269
+          "impact": 22.3,
+          "log_shap": 1.8572
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.4,
-          "log_shap": 0.4061
+          "impact": 4.8,
+          "log_shap": 0.3963
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 2.0,
-          "log_shap": 0.179
+          "impact": 2.2,
+          "log_shap": 0.1871
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.6,
-          "log_shap": 0.1482
+          "impact": 1.8,
+          "log_shap": 0.1523
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.7,
-          "log_shap": 0.0666
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.7,
-          "log_shap": -0.0627
+          "impact": 0.9,
+          "log_shap": 0.0734
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.5,
-          "log_shap": -0.0412
+          "impact": 0.7,
+          "log_shap": -0.0547
+        },
+        {
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.4,
+          "log_shap": 0.0375
         }
       ]
     },
@@ -365,45 +365,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 192.0,
-      "pred_gbm": 166.2,
+      "pred_gbm": 173.0,
       "pred_persist": 192.0,
-      "pred_blend": 179.1,
+      "pred_blend": 182.5,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 50.6,
-          "log_shap": 2.3821
+          "impact": 52.2,
+          "log_shap": 2.3663
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 10.7,
-          "log_shap": 0.5038
+          "impact": 11.1,
+          "log_shap": 0.5021
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 4.9,
-          "log_shap": 0.2299
+          "impact": 5.1,
+          "log_shap": 0.2314
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.0,
-          "log_shap": 0.1904
+          "impact": 4.2,
+          "log_shap": 0.1894
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.7,
-          "log_shap": 0.0804
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 1.3,
-          "log_shap": -0.0601
+          "impact": 1.9,
+          "log_shap": 0.0844
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 1.1,
-          "log_shap": 0.0536
+          "impact": 1.3,
+          "log_shap": 0.059
+        },
+        {
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 0.9,
+          "log_shap": 0.0429
         }
       ]
     },
@@ -415,45 +415,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 329.0,
-      "pred_gbm": 258.2,
+      "pred_gbm": 257.7,
       "pred_persist": 329.0,
-      "pred_blend": 293.6,
+      "pred_blend": 293.3,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 81.9,
-          "log_shap": 2.7349
+          "impact": 81.3,
+          "log_shap": 2.712
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 14.8,
-          "log_shap": 0.4939
+          "impact": 14.7,
+          "log_shap": 0.4897
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 8.9,
-          "log_shap": 0.2978
+          "log_shap": 0.2981
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 5.6,
-          "log_shap": 0.1858
+          "impact": 5.7,
+          "log_shap": 0.1894
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 2.1,
+          "log_shap": 0.0704
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 2.1,
-          "log_shap": 0.0692
-        },
-        {
-          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 2.0,
-          "log_shap": 0.0684
+          "log_shap": 0.0699
         },
         {
           "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.4,
-          "log_shap": 0.0465
+          "impact": 1.3,
+          "log_shap": 0.0443
         }
       ]
     },
@@ -465,45 +465,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 504.0,
-      "pred_gbm": 424.8,
+      "pred_gbm": 425.5,
       "pred_persist": 504.0,
-      "pred_blend": 464.4,
+      "pred_blend": 464.7,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 134.2,
-          "log_shap": 3.0139
+          "impact": 133.6,
+          "log_shap": 3.0207
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 18.3,
-          "log_shap": 0.4118
+          "impact": 18.4,
+          "log_shap": 0.415
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 13.2,
-          "log_shap": 0.2965
+          "log_shap": 0.2984
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 8.8,
-          "log_shap": 0.1983
+          "impact": 8.9,
+          "log_shap": 0.2007
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 8.4,
-          "log_shap": 0.1882
+          "impact": 8.1,
+          "log_shap": 0.1837
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (বাড়িয়েছে)",
-          "impact": 5.9,
-          "log_shap": 0.1315
+          "impact": 5.6,
+          "log_shap": 0.127
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 3.5,
-          "log_shap": 0.0782
+          "log_shap": 0.0784
         }
       ]
     },
@@ -515,45 +515,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 19.0,
-      "pred_gbm": 16.2,
+      "pred_gbm": 21.4,
       "pred_persist": 19.0,
-      "pred_blend": 17.6,
-      "risk_level": "low",
+      "pred_blend": 20.2,
+      "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 2.9,
-          "log_shap": 0.7504
+          "impact": 4.0,
+          "log_shap": 0.7953
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.4,
-          "log_shap": 0.3568
-        },
-        {
-          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.4,
-          "log_shap": -0.1026
+          "impact": 1.9,
+          "log_shap": 0.3765
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 0.4,
-          "log_shap": 0.0973
+          "impact": 0.5,
+          "log_shap": 0.1068
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.3,
-          "log_shap": -0.0743
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.5,
+          "log_shap": -0.0995
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 0.3,
-          "log_shap": 0.0713
+          "impact": 0.4,
+          "log_shap": 0.0716
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.3,
-          "log_shap": 0.0705
+          "log_shap": 0.0689
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0637
         }
       ]
     },
@@ -565,45 +565,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 240.0,
-      "pred_gbm": 199.3,
+      "pred_gbm": 209.9,
       "pred_persist": 240.0,
-      "pred_blend": 219.6,
+      "pred_blend": 225.0,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 61.5,
-          "log_shap": 2.5309
+          "impact": 64.3,
+          "log_shap": 2.5466
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 10.5,
-          "log_shap": 0.4344
+          "impact": 11.3,
+          "log_shap": 0.4453
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 6.4,
-          "log_shap": 0.264
+          "impact": 6.7,
+          "log_shap": 0.2645
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.6,
-          "log_shap": 0.1894
+          "impact": 4.7,
+          "log_shap": 0.1877
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.9,
-          "log_shap": 0.0773
+          "impact": 2.0,
+          "log_shap": 0.0783
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
           "impact": 1.7,
-          "log_shap": 0.0683
+          "log_shap": 0.067
         },
         {
           "label": "latitude (বাড়িয়েছে)",
-          "impact": 1.5,
-          "log_shap": 0.0606
+          "impact": 1.6,
+          "log_shap": 0.0651
         }
       ]
     },
@@ -615,45 +615,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 215.0,
-      "pred_gbm": 192.3,
+      "pred_gbm": 184.5,
       "pred_persist": 215.0,
-      "pred_blend": 203.6,
+      "pred_blend": 199.7,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 58.5,
-          "log_shap": 2.4607
+          "impact": 55.5,
+          "log_shap": 2.423
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 9.9,
-          "log_shap": 0.4156
+          "impact": 9.7,
+          "log_shap": 0.423
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 5.9,
-          "log_shap": 0.2472
+          "impact": 5.7,
+          "log_shap": 0.2483
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.5,
-          "log_shap": 0.1883
+          "impact": 4.3,
+          "log_shap": 0.1895
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (বাড়িয়েছে)",
-          "impact": 2.7,
-          "log_shap": 0.1154
+          "impact": 2.5,
+          "log_shap": 0.1111
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 2.0,
-          "log_shap": 0.0839
+          "impact": 2.1,
+          "log_shap": 0.0922
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.6,
-          "log_shap": 0.0679
+          "impact": 1.7,
+          "log_shap": 0.0751
         }
       ]
     },
@@ -665,45 +665,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 2504.0,
-      "pred_gbm": 2885.4,
+      "pred_gbm": 2769.9,
       "pred_persist": 2504.0,
-      "pred_blend": 2694.7,
+      "pred_blend": 2637.0,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 936.7,
-          "log_shap": 4.4245
+          "impact": 894.0,
+          "log_shap": 4.4183
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 117.1,
-          "log_shap": 0.5533
+          "impact": 111.6,
+          "log_shap": 0.5514
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 97.0,
-          "log_shap": 0.458
+          "impact": 92.7,
+          "log_shap": 0.4581
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 43.1,
-          "log_shap": 0.2036
+          "impact": 41.8,
+          "log_shap": 0.2068
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 42.9,
-          "log_shap": 0.2026
+          "impact": 41.3,
+          "log_shap": 0.2043
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (বাড়িয়েছে)",
-          "impact": 36.6,
-          "log_shap": 0.1727
+          "impact": 31.9,
+          "log_shap": 0.1578
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 22.3,
-          "log_shap": 0.1054
+          "impact": 21.4,
+          "log_shap": 0.106
         }
       ]
     },
@@ -715,45 +715,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 122.0,
-      "pred_gbm": 67.9,
+      "pred_gbm": 67.2,
       "pred_persist": 122.0,
-      "pred_blend": 95.0,
+      "pred_blend": 94.6,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 21.1,
-          "log_shap": 2.0051
+          "impact": 20.7,
+          "log_shap": 2.0
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.8,
-          "log_shap": 0.2677
+          "impact": 2.7,
+          "log_shap": 0.2579
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 2.3,
-          "log_shap": 0.2151
+          "impact": 2.2,
+          "log_shap": 0.2169
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.7,
-          "log_shap": 0.1638
+          "impact": 1.8,
+          "log_shap": 0.1744
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.6,
-          "log_shap": -0.058
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.6,
-          "log_shap": -0.0524
+          "impact": 0.9,
+          "log_shap": -0.0834
         },
         {
           "label": "latitude (কমিয়েছে)",
           "impact": 0.5,
-          "log_shap": -0.0471
+          "log_shap": -0.0469
+        },
+        {
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.5,
+          "log_shap": 0.0455
         }
       ]
     },
@@ -765,45 +765,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 409.0,
-      "pred_gbm": 253.2,
+      "pred_gbm": 262.7,
       "pred_persist": 409.0,
-      "pred_blend": 331.1,
+      "pred_blend": 335.8,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 76.0,
-          "log_shap": 2.7727
+          "impact": 78.1,
+          "log_shap": 2.761
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 12.6,
-          "log_shap": 0.4609
+          "impact": 13.0,
+          "log_shap": 0.4588
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 8.0,
-          "log_shap": 0.29
+          "impact": 8.2,
+          "log_shap": 0.2907
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 5.7,
-          "log_shap": 0.2061
+          "impact": 5.8,
+          "log_shap": 0.2048
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 3.2,
-          "log_shap": 0.1156
+          "impact": 3.1,
+          "log_shap": 0.1096
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 2.3,
-          "log_shap": 0.0836
+          "impact": 2.4,
+          "log_shap": 0.0853
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.9,
-          "log_shap": 0.0677
+          "impact": 2.0,
+          "log_shap": 0.0708
         }
       ]
     },
@@ -815,45 +815,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 121.0,
-      "pred_gbm": 92.9,
+      "pred_gbm": 100.4,
       "pred_persist": 121.0,
-      "pred_blend": 107.0,
+      "pred_blend": 110.7,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 27.1,
-          "log_shap": 1.9703
+          "impact": 29.4,
+          "log_shap": 1.9952
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 6.0,
-          "log_shap": 0.4344
+          "impact": 6.4,
+          "log_shap": 0.4338
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 2.8,
-          "log_shap": 0.2024
+          "impact": 2.9,
+          "log_shap": 0.1995
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.6,
-          "log_shap": 0.1886
+          "impact": 2.8,
+          "log_shap": 0.191
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.0,
-          "log_shap": 0.0697
+          "impact": 1.1,
+          "log_shap": 0.074
         },
         {
           "label": "৪ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.6,
-          "log_shap": 0.0445
+          "impact": 0.7,
+          "log_shap": 0.045
         },
         {
-          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 0.5,
-          "log_shap": 0.0371
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 0.6,
+          "log_shap": 0.0412
         }
       ]
     },
@@ -865,45 +865,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 73.0,
-      "pred_gbm": 44.7,
+      "pred_gbm": 46.1,
       "pred_persist": 73.0,
-      "pred_blend": 58.9,
+      "pred_blend": 59.5,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 12.5,
-          "log_shap": 1.6116
+          "impact": 12.7,
+          "log_shap": 1.6203
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 2.2,
-          "log_shap": 0.2795
+          "log_shap": 0.2777
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 1.4,
-          "log_shap": 0.1813
+          "log_shap": 0.1781
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 1.0,
-          "log_shap": 0.1254
+          "log_shap": 0.1317
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.4,
-          "log_shap": -0.0557
+          "impact": 0.6,
+          "log_shap": -0.0813
         },
         {
           "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
           "impact": 0.4,
-          "log_shap": -0.0509
+          "log_shap": -0.0531
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.3,
-          "log_shap": -0.0442
+          "label": "২ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0485
         }
       ]
     },
@@ -915,45 +915,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 636.0,
-      "pred_gbm": 492.9,
+      "pred_gbm": 500.3,
       "pred_persist": 636.0,
-      "pred_blend": 564.4,
+      "pred_blend": 568.1,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 154.8,
-          "log_shap": 3.1163
+          "impact": 155.7,
+          "log_shap": 3.113
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 21.8,
-          "log_shap": 0.4389
+          "impact": 21.7,
+          "log_shap": 0.4337
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 14.4,
-          "log_shap": 0.2899
+          "impact": 14.5,
+          "log_shap": 0.2898
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 10.4,
-          "log_shap": 0.2089
+          "impact": 10.5,
+          "log_shap": 0.2106
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 9.2,
-          "log_shap": 0.1847
+          "impact": 9.1,
+          "log_shap": 0.1815
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 5.2,
-          "log_shap": 0.1055
+          "log_shap": 0.1044
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 3.7,
-          "log_shap": 0.0747
+          "log_shap": 0.073
         }
       ]
     },
@@ -965,45 +965,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 184.0,
-      "pred_gbm": 117.2,
+      "pred_gbm": 120.1,
       "pred_persist": 184.0,
-      "pred_blend": 150.6,
+      "pred_blend": 152.0,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 33.3,
-          "log_shap": 2.2497
+          "impact": 33.9,
+          "log_shap": 2.2244
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 6.5,
-          "log_shap": 0.4391
+          "impact": 6.7,
+          "log_shap": 0.4427
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 3.0,
-          "log_shap": 0.2009
+          "impact": 3.1,
+          "log_shap": 0.2053
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.9,
-          "log_shap": 0.1952
+          "impact": 3.0,
+          "log_shap": 0.1949
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 1.9,
-          "log_shap": 0.1305
+          "impact": 1.8,
+          "log_shap": 0.1193
         },
         {
           "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 1.3,
-          "log_shap": -0.0896
+          "impact": 1.1,
+          "log_shap": -0.0731
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.9,
-          "log_shap": 0.0633
+          "impact": 1.0,
+          "log_shap": 0.0681
         }
       ]
     },
@@ -1015,45 +1015,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 32.0,
-      "pred_gbm": 19.9,
+      "pred_gbm": 19.2,
       "pred_persist": 32.0,
-      "pred_blend": 26.0,
+      "pred_blend": 25.6,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 4.9,
-          "log_shap": 1.0742
+          "impact": 4.5,
+          "log_shap": 1.0412
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.3,
-          "log_shap": 0.2847
+          "impact": 1.2,
+          "log_shap": 0.2764
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 0.6,
-          "log_shap": 0.1308
+          "impact": 0.5,
+          "log_shap": 0.1209
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.4,
-          "log_shap": -0.0823
+          "impact": 0.3,
+          "log_shap": -0.0804
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.3,
-          "log_shap": 0.0671
+          "log_shap": 0.073
+        },
+        {
+          "label": "২ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0704
         },
         {
           "label": "শহরাঞ্চলের হার (%) (কমিয়েছে)",
           "impact": 0.2,
-          "log_shap": -0.0442
-        },
-        {
-          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.2,
-          "log_shap": 0.0399
+          "log_shap": -0.0513
         }
       ]
     },
@@ -1065,45 +1065,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 78.0,
-      "pred_gbm": 60.5,
+      "pred_gbm": 66.8,
       "pred_persist": 78.0,
-      "pred_blend": 69.3,
+      "pred_blend": 72.4,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 16.9,
-          "log_shap": 1.6693
+          "impact": 18.6,
+          "log_shap": 1.6854
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.5,
-          "log_shap": 0.343
+          "impact": 3.8,
+          "log_shap": 0.3447
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.8,
-          "log_shap": 0.1732
+          "impact": 1.9,
+          "log_shap": 0.1716
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.0,
-          "log_shap": 0.0989
+          "impact": 1.2,
+          "log_shap": 0.1058
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.6,
-          "log_shap": 0.056
+          "impact": 0.7,
+          "log_shap": 0.0598
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.5,
-          "log_shap": -0.0491
+          "label": "২ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.6,
+          "log_shap": -0.0523
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 0.4,
-          "log_shap": 0.043
+          "impact": 0.5,
+          "log_shap": 0.0452
         }
       ]
     },
@@ -1115,45 +1115,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 191.0,
-      "pred_gbm": 154.1,
+      "pred_gbm": 161.1,
       "pred_persist": 191.0,
-      "pred_blend": 172.5,
+      "pred_blend": 176.1,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 46.3,
-          "log_shap": 2.3371
+          "impact": 48.3,
+          "log_shap": 2.3234
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 8.9,
-          "log_shap": 0.4482
+          "impact": 9.1,
+          "log_shap": 0.4363
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 4.5,
-          "log_shap": 0.2287
+          "impact": 4.8,
+          "log_shap": 0.2315
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.5,
-          "log_shap": 0.1762
+          "impact": 3.7,
+          "log_shap": 0.1797
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 1.6,
-          "log_shap": 0.0825
+          "impact": 1.7,
+          "log_shap": 0.084
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.3,
-          "log_shap": 0.0661
+          "impact": 1.4,
+          "log_shap": 0.0693
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 1.3,
-          "log_shap": -0.0637
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.0491
         }
       ]
     },
@@ -1165,45 +1165,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 88.0,
-      "pred_gbm": 53.1,
+      "pred_gbm": 66.2,
       "pred_persist": 88.0,
-      "pred_blend": 70.5,
+      "pred_blend": 77.1,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 13.9,
-          "log_shap": 1.7209
+          "impact": 17.7,
+          "log_shap": 1.7489
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.5,
-          "log_shap": 0.4319
+          "impact": 4.5,
+          "log_shap": 0.4421
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.4,
-          "log_shap": 0.1727
+          "impact": 1.9,
+          "log_shap": 0.1862
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.3,
-          "log_shap": 0.1654
+          "impact": 1.7,
+          "log_shap": 0.1678
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
-          "impact": 0.8,
-          "log_shap": -0.0983
+          "impact": 1.1,
+          "log_shap": -0.106
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.6,
-          "log_shap": 0.0718
+          "impact": 0.7,
+          "log_shap": 0.0737
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.5,
-          "log_shap": -0.0578
+          "log_shap": 0.0445
         }
       ]
     },
@@ -1215,45 +1215,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 78.0,
-      "pred_gbm": 60.0,
+      "pred_gbm": 68.7,
       "pred_persist": 78.0,
-      "pred_blend": 69.0,
+      "pred_blend": 73.3,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 16.1,
-          "log_shap": 1.6638
+          "impact": 18.6,
+          "log_shap": 1.6902
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.9,
-          "log_shap": 0.406
+          "impact": 4.5,
+          "log_shap": 0.4099
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.6,
-          "log_shap": 0.1702
+          "impact": 1.9,
+          "log_shap": 0.1723
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.3,
-          "log_shap": 0.1357
+          "impact": 1.5,
+          "log_shap": 0.1347
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.6,
-          "log_shap": 0.067
+          "impact": 0.8,
+          "log_shap": 0.0726
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.6,
-          "log_shap": 0.0597
+          "log_shap": 0.0579
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.6,
-          "log_shap": -0.0577
+          "log_shap": -0.0546
         }
       ]
     },
@@ -1265,45 +1265,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 28.0,
-      "pred_gbm": 17.1,
+      "pred_gbm": 17.0,
       "pred_persist": 28.0,
-      "pred_blend": 22.6,
+      "pred_blend": 22.5,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 3.8,
-          "log_shap": 0.8697
+          "impact": 3.7,
+          "log_shap": 0.8564
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.7,
-          "log_shap": 0.1527
+          "log_shap": 0.1559
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.4,
-          "log_shap": 0.0978
+          "log_shap": 0.104
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 0.4,
-          "log_shap": 0.0905
+          "log_shap": 0.0909
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.4,
-          "log_shap": -0.0864
+          "log_shap": -0.0877
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 0.4,
-          "log_shap": 0.0829
+          "impact": 0.3,
+          "log_shap": 0.0798
         },
         {
           "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.2,
-          "log_shap": 0.0549
+          "log_shap": 0.057
         }
       ]
     },
@@ -1315,45 +1315,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 62.0,
-      "pred_gbm": 35.2,
+      "pred_gbm": 31.4,
       "pred_persist": 62.0,
-      "pred_blend": 48.6,
+      "pred_blend": 46.7,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 9.4,
-          "log_shap": 1.4562
+          "impact": 8.2,
+          "log_shap": 1.4225
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 1.9,
-          "log_shap": 0.3002
+          "log_shap": 0.3217
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.1,
-          "log_shap": 0.1731
+          "impact": 1.0,
+          "log_shap": 0.1682
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.6,
-          "log_shap": 0.0995
-        },
-        {
-          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.6,
-          "log_shap": -0.0875
+          "log_shap": 0.1008
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
-          "impact": 0.6,
-          "log_shap": -0.0853
+          "impact": 0.5,
+          "log_shap": -0.0867
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.5,
+          "log_shap": -0.0823
         },
         {
           "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
           "impact": 0.4,
-          "log_shap": -0.0604
+          "log_shap": -0.062
         }
       ]
     },
@@ -1365,45 +1365,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 676.0,
-      "pred_gbm": 521.6,
+      "pred_gbm": 531.9,
       "pred_persist": 676.0,
-      "pred_blend": 598.8,
+      "pred_blend": 604.0,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 167.3,
-          "log_shap": 3.1946
+          "impact": 169.0,
+          "log_shap": 3.1736
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 25.8,
-          "log_shap": 0.4922
+          "impact": 26.1,
+          "log_shap": 0.4907
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 16.2,
+          "impact": 16.5,
           "log_shap": 0.3099
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 10.9,
-          "log_shap": 0.2076
+          "impact": 11.3,
+          "log_shap": 0.2122
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 9.2,
-          "log_shap": 0.1758
+          "log_shap": 0.1719
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 4.0,
-          "log_shap": 0.0766
+          "impact": 4.1,
+          "log_shap": 0.0765
         },
         {
           "label": "৩ বছরের গড় মাত্রা (বাড়িয়েছে)",
-          "impact": 3.4,
-          "log_shap": 0.0659
+          "impact": 3.2,
+          "log_shap": 0.0596
         }
       ]
     },
@@ -1415,45 +1415,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 167.0,
-      "pred_gbm": 126.0,
+      "pred_gbm": 129.2,
       "pred_persist": 167.0,
-      "pred_blend": 146.5,
+      "pred_blend": 148.1,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 35.1,
-          "log_shap": 2.1264
+          "impact": 35.6,
+          "log_shap": 2.1248
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 7.4,
-          "log_shap": 0.4465
+          "impact": 7.5,
+          "log_shap": 0.4479
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 3.4,
-          "log_shap": 0.2058
+          "impact": 3.5,
+          "log_shap": 0.2083
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 3.2,
-          "log_shap": 0.1911
+          "log_shap": 0.1918
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 1.9,
-          "log_shap": 0.1137
+          "impact": 1.8,
+          "log_shap": 0.11
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.1,
-          "log_shap": 0.0663
+          "impact": 1.2,
+          "log_shap": 0.0695
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 1.0,
-          "log_shap": 0.0615
+          "impact": 1.1,
+          "log_shap": 0.064
         }
       ]
     },
@@ -1465,45 +1465,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 9.0,
-      "pred_gbm": 6.3,
+      "pred_gbm": 6.4,
       "pred_persist": 9.0,
-      "pred_blend": 7.6,
+      "pred_blend": 7.7,
       "risk_level": "low",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
           "impact": 0.8,
-          "log_shap": 0.3673
+          "log_shap": 0.3622
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.3,
-          "log_shap": -0.1271
+          "log_shap": -0.1249
         },
         {
           "label": "২ সপ্তাহ আগের কেস (কমিয়েছে)",
           "impact": 0.2,
-          "log_shap": -0.102
+          "log_shap": -0.1028
         },
         {
           "label": "latitude (কমিয়েছে)",
-          "impact": 0.2,
-          "log_shap": -0.0683
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
           "impact": 0.1,
-          "log_shap": -0.0568
+          "log_shap": -0.0648
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.1,
-          "log_shap": 0.0566
+          "log_shap": 0.0603
+        },
+        {
+          "label": "বিভাগের গত বছরের কেস (বাড়িয়েছে)",
+          "impact": 0.1,
+          "log_shap": 0.0538
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 0.1,
-          "log_shap": 0.0563
+          "log_shap": 0.0533
         }
       ]
     },
@@ -1515,45 +1515,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 111.0,
-      "pred_gbm": 89.5,
+      "pred_gbm": 100.9,
       "pred_persist": 111.0,
-      "pred_blend": 100.2,
+      "pred_blend": 106.0,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 26.0,
-          "log_shap": 1.9576
+          "impact": 29.7,
+          "log_shap": 1.9863
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 5.4,
-          "log_shap": 0.4077
+          "impact": 6.0,
+          "log_shap": 0.403
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 2.7,
-          "log_shap": 0.2033
+          "impact": 3.1,
+          "log_shap": 0.2057
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.0,
-          "log_shap": 0.1541
+          "impact": 2.3,
+          "log_shap": 0.1552
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 1.0,
-          "log_shap": 0.0763
+          "impact": 1.2,
+          "log_shap": 0.078
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.0,
-          "log_shap": 0.0738
+          "impact": 1.1,
+          "log_shap": 0.0755
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.8,
-          "log_shap": -0.0566
+          "log_shap": 0.0539
         }
       ]
     },
@@ -1565,20 +1565,20 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 66.0,
-      "pred_gbm": 34.7,
+      "pred_gbm": 37.5,
       "pred_persist": 66.0,
-      "pred_blend": 50.3,
+      "pred_blend": 51.7,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 9.8,
-          "log_shap": 1.4826
+          "impact": 10.3,
+          "log_shap": 1.4615
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.8,
-          "log_shap": 0.2647
+          "impact": 1.9,
+          "log_shap": 0.27
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
@@ -1587,23 +1587,23 @@
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 0.7,
-          "log_shap": 0.1045
+          "impact": 0.8,
+          "log_shap": 0.1068
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.6,
-          "log_shap": -0.0836
+          "log_shap": -0.08
         },
         {
           "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
-          "impact": 0.4,
-          "log_shap": -0.063
+          "impact": 0.5,
+          "log_shap": -0.0677
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.3,
-          "log_shap": 0.0512
+          "impact": 0.4,
+          "log_shap": 0.0547
         }
       ]
     },
@@ -1615,45 +1615,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 22.0,
-      "pred_gbm": 16.8,
+      "pred_gbm": 18.1,
       "pred_persist": 22.0,
-      "pred_blend": 19.4,
-      "risk_level": "low",
+      "pred_blend": 20.0,
+      "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 3.1,
-          "log_shap": 0.7895
+          "impact": 3.4,
+          "log_shap": 0.8022
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.4,
-          "log_shap": 0.3536
+          "impact": 1.5,
+          "log_shap": 0.3641
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.5,
-          "log_shap": 0.1277
+          "log_shap": 0.1272
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.4,
-          "log_shap": -0.1009
+          "log_shap": -0.0973
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 0.4,
-          "log_shap": 0.0918
+          "log_shap": 0.0882
         },
         {
           "label": "latitude (কমিয়েছে)",
-          "impact": 0.3,
-          "log_shap": -0.0759
+          "impact": 0.4,
+          "log_shap": -0.0852
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.2,
-          "log_shap": -0.0622
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.3,
+          "log_shap": 0.0613
         }
       ]
     },
@@ -1665,45 +1665,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 173.0,
-      "pred_gbm": 122.4,
+      "pred_gbm": 137.7,
       "pred_persist": 173.0,
-      "pred_blend": 147.7,
+      "pred_blend": 155.4,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 34.6,
-          "log_shap": 2.1567
+          "impact": 38.8,
+          "log_shap": 2.1573
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 6.4,
-          "log_shap": 0.3958
+          "impact": 7.5,
+          "log_shap": 0.4143
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 3.3,
-          "log_shap": 0.2047
+          "impact": 3.8,
+          "log_shap": 0.213
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.0,
-          "log_shap": 0.1861
+          "impact": 3.4,
+          "log_shap": 0.1889
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 2.0,
-          "log_shap": 0.1237
+          "impact": 2.2,
+          "log_shap": 0.1207
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
           "impact": 1.1,
-          "log_shap": 0.068
+          "log_shap": 0.0596
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 1.0,
-          "log_shap": -0.0648
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.0591
         }
       ]
     },
@@ -1715,45 +1715,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 53.0,
-      "pred_gbm": 29.6,
+      "pred_gbm": 33.0,
       "pred_persist": 53.0,
-      "pred_blend": 41.3,
+      "pred_blend": 43.0,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 7.9,
-          "log_shap": 1.3521
+          "impact": 8.7,
+          "log_shap": 1.3585
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.6,
-          "log_shap": 0.2815
+          "impact": 1.9,
+          "log_shap": 0.2901
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 0.8,
-          "log_shap": 0.1384
+          "impact": 0.9,
+          "log_shap": 0.1343
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 0.6,
-          "log_shap": 0.1006
+          "impact": 0.7,
+          "log_shap": 0.1054
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.5,
-          "log_shap": -0.0897
+          "impact": 0.6,
+          "log_shap": -0.0885
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.3,
-          "log_shap": 0.0527
+          "log_shap": 0.0538
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "label": "২ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
           "impact": 0.3,
-          "log_shap": -0.0492
+          "log_shap": -0.0449
         }
       ]
     },
@@ -1765,45 +1765,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 274.0,
-      "pred_gbm": 240.0,
+      "pred_gbm": 227.7,
       "pred_persist": 274.0,
-      "pred_blend": 257.0,
+      "pred_blend": 250.8,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 69.4,
-          "log_shap": 2.4485
+          "impact": 65.2,
+          "log_shap": 2.4282
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 13.2,
-          "log_shap": 0.4641
+          "impact": 12.4,
+          "log_shap": 0.4617
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 6.7,
-          "log_shap": 0.236
+          "impact": 6.3,
+          "log_shap": 0.2361
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 5.9,
-          "log_shap": 0.2089
+          "impact": 5.6,
+          "log_shap": 0.2078
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.6,
-          "log_shap": 0.1614
+          "impact": 4.3,
+          "log_shap": 0.1602
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 3.1,
-          "log_shap": 0.11
+          "impact": 2.9,
+          "log_shap": 0.1083
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 2.1,
-          "log_shap": 0.0733
+          "log_shap": 0.0766
         }
       ]
     },
@@ -1815,45 +1815,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 77.0,
-      "pred_gbm": 44.8,
+      "pred_gbm": 50.1,
       "pred_persist": 77.0,
-      "pred_blend": 60.9,
+      "pred_blend": 63.6,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 11.9,
-          "log_shap": 1.5852
+          "impact": 13.2,
+          "log_shap": 1.6016
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.7,
-          "log_shap": 0.3672
+          "impact": 3.0,
+          "log_shap": 0.366
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.3,
-          "log_shap": 0.1773
+          "impact": 1.5,
+          "log_shap": 0.1759
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.1,
-          "log_shap": 0.1507
+          "impact": 1.3,
+          "log_shap": 0.1568
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.0845
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
-          "impact": 0.5,
-          "log_shap": -0.0703
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.5,
-          "log_shap": -0.0632
+          "impact": 0.6,
+          "log_shap": -0.0785
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 0.5,
-          "log_shap": 0.062
+          "log_shap": 0.0649
         }
       ]
     },
@@ -1865,45 +1865,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 1.0,
-      "pred_gbm": 2.8,
+      "pred_gbm": 2.9,
       "pred_persist": 1.0,
-      "pred_blend": 1.9,
+      "pred_blend": 2.0,
       "risk_level": "low",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (কমিয়েছে)",
           "impact": 0.5,
-          "log_shap": -0.6474
+          "log_shap": -0.6528
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.3,
-          "log_shap": 0.3669
-        },
-        {
-          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.1,
-          "log_shap": -0.1023
-        },
-        {
-          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 0.1,
-          "log_shap": 0.0854
+          "log_shap": 0.3637
         },
         {
           "label": "৪ সপ্তাহের মোট বৃষ্টি (বাড়িয়েছে)",
           "impact": 0.1,
-          "log_shap": 0.0786
+          "log_shap": 0.1226
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.1,
+          "log_shap": -0.0958
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 0.1,
+          "log_shap": 0.0901
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (কমিয়েছে)",
           "impact": 0.1,
-          "log_shap": -0.0771
+          "log_shap": -0.0742
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 0.1,
-          "log_shap": 0.076
+          "log_shap": 0.0705
         }
       ]
     },
@@ -1915,45 +1915,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 110.0,
-      "pred_gbm": 73.2,
+      "pred_gbm": 72.4,
       "pred_persist": 110.0,
-      "pred_blend": 91.6,
+      "pred_blend": 91.2,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
           "impact": 19.7,
-          "log_shap": 1.8168
+          "log_shap": 1.8289
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.8,
-          "log_shap": 0.3472
+          "impact": 3.6,
+          "log_shap": 0.3369
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 2.0,
-          "log_shap": 0.1817
+          "log_shap": 0.1836
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 1.7,
-          "log_shap": 0.1546
+          "log_shap": 0.1539
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 1.5,
-          "log_shap": 0.1392
+          "impact": 1.4,
+          "log_shap": 0.1299
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.8,
-          "log_shap": -0.0767
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.9,
+          "log_shap": -0.0812
         },
         {
-          "label": "বিভাগীয় Stage-1 পূর্বাভাস (বাড়িয়েছে)",
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
           "impact": 0.7,
-          "log_shap": 0.0665
+          "log_shap": 0.0622
         }
       ]
     },
@@ -1965,30 +1965,35 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 377.0,
-      "pred_gbm": 332.0,
+      "pred_gbm": 331.6,
       "pred_persist": 377.0,
-      "pred_blend": 354.5,
+      "pred_blend": 354.3,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 104.2,
-          "log_shap": 2.8266
+          "impact": 103.5,
+          "log_shap": 2.8058
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 18.3,
-          "log_shap": 0.4962
+          "impact": 18.2,
+          "log_shap": 0.4939
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 11.4,
-          "log_shap": 0.3082
+          "impact": 11.3,
+          "log_shap": 0.3051
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 5.9,
-          "log_shap": 0.1593
+          "log_shap": 0.1594
+        },
+        {
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 3.1,
+          "log_shap": 0.0844
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (বাড়িয়েছে)",
@@ -1996,14 +2001,9 @@
           "log_shap": 0.0838
         },
         {
-          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 3.0,
           "log_shap": 0.0812
-        },
-        {
-          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 2.9,
-          "log_shap": 0.0788
         }
       ]
     },
@@ -2015,45 +2015,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 58.0,
-      "pred_gbm": 40.2,
+      "pred_gbm": 38.0,
       "pred_persist": 58.0,
-      "pred_blend": 49.1,
+      "pred_blend": 48.0,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 10.6,
-          "log_shap": 1.4496
+          "impact": 9.9,
+          "log_shap": 1.4294
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.0,
-          "log_shap": 0.2712
+          "impact": 1.9,
+          "log_shap": 0.2704
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.2,
-          "log_shap": 0.1644
+          "impact": 1.1,
+          "log_shap": 0.1619
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.9,
-          "log_shap": 0.1258
+          "log_shap": 0.133
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.7,
-          "log_shap": -0.0916
+          "log_shap": -0.0964
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.5,
-          "log_shap": 0.0704
+          "log_shap": 0.0682
         },
         {
           "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
           "impact": 0.4,
-          "log_shap": -0.0573
+          "log_shap": -0.0591
         }
       ]
     },
@@ -2065,45 +2065,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 34.0,
-      "pred_gbm": 27.9,
+      "pred_gbm": 29.5,
       "pred_persist": 34.0,
-      "pred_blend": 31.0,
+      "pred_blend": 31.7,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 6.2,
-          "log_shap": 1.0744
+          "impact": 6.4,
+          "log_shap": 1.0409
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.0,
-          "log_shap": 0.3431
+          "impact": 2.1,
+          "log_shap": 0.3446
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 0.8,
-          "log_shap": 0.144
+          "impact": 0.9,
+          "log_shap": 0.1521
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 0.7,
-          "log_shap": 0.114
+          "impact": 0.6,
+          "log_shap": 0.1058
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.5,
-          "log_shap": -0.0925
+          "impact": 0.6,
+          "log_shap": -0.0966
+        },
+        {
+          "label": "২ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0698
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 0.3,
-          "log_shap": 0.0541
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.3,
-          "log_shap": -0.0437
+          "log_shap": 0.0549
         }
       ]
     },
@@ -2115,45 +2115,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 278.0,
-      "pred_gbm": 210.9,
+      "pred_gbm": 218.6,
       "pred_persist": 278.0,
-      "pred_blend": 244.4,
+      "pred_blend": 248.3,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 60.9,
-          "log_shap": 2.465
+          "impact": 63.2,
+          "log_shap": 2.4491
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 11.9,
-          "log_shap": 0.4818
+          "impact": 12.4,
+          "log_shap": 0.479
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 6.3,
-          "log_shap": 0.2557
+          "impact": 6.6,
+          "log_shap": 0.2572
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 5.4,
-          "log_shap": 0.2169
+          "impact": 5.6,
+          "log_shap": 0.217
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 2.7,
-          "log_shap": 0.1111
+          "impact": 2.9,
+          "log_shap": 0.1116
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 2.4,
-          "log_shap": 0.0968
+          "impact": 2.5,
+          "log_shap": 0.0987
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.8,
-          "log_shap": 0.0726
+          "impact": 1.9,
+          "log_shap": 0.0753
         }
       ]
     },
@@ -2165,45 +2165,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 202.0,
-      "pred_gbm": 176.3,
+      "pred_gbm": 185.3,
       "pred_persist": 202.0,
-      "pred_blend": 189.1,
+      "pred_blend": 193.6,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 50.8,
-          "log_shap": 2.3023
+          "impact": 52.8,
+          "log_shap": 2.298
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 10.5,
-          "log_shap": 0.4773
+          "impact": 11.1,
+          "log_shap": 0.482
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 4.6,
-          "log_shap": 0.2102
+          "impact": 4.9,
+          "log_shap": 0.2138
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.6,
-          "log_shap": 0.2068
+          "impact": 4.8,
+          "log_shap": 0.2086
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 2.6,
+          "impact": 2.7,
           "log_shap": 0.1192
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.6,
-          "log_shap": 0.0727
+          "impact": 1.7,
+          "log_shap": 0.0751
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 1.5,
-          "log_shap": 0.0698
+          "impact": 1.7,
+          "log_shap": 0.0743
         }
       ]
     },
@@ -2215,45 +2215,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 37.0,
-      "pred_gbm": 30.0,
+      "pred_gbm": 29.1,
       "pred_persist": 37.0,
-      "pred_blend": 33.5,
+      "pred_blend": 33.1,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 7.3,
-          "log_shap": 1.1701
+          "impact": 7.0,
+          "log_shap": 1.1464
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.7,
-          "log_shap": 0.2736
+          "impact": 1.6,
+          "log_shap": 0.2705
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 0.7,
-          "log_shap": 0.1202
+          "impact": 0.8,
+          "log_shap": 0.125
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 0.7,
-          "log_shap": 0.1163
+          "log_shap": 0.1095
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.5,
-          "log_shap": -0.0868
+          "log_shap": -0.0879
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.5,
-          "log_shap": 0.0782
+          "log_shap": 0.0788
         },
         {
-          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 0.3,
-          "log_shap": 0.0485
+          "label": "২ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0657
         }
       ]
     },
@@ -2265,45 +2265,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 51.0,
-      "pred_gbm": 45.8,
+      "pred_gbm": 45.0,
       "pred_persist": 51.0,
-      "pred_blend": 48.4,
+      "pred_blend": 48.0,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 11.3,
-          "log_shap": 1.385
+          "impact": 11.0,
+          "log_shap": 1.379
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.3,
-          "log_shap": 0.4087
+          "impact": 3.2,
+          "log_shap": 0.4021
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 1.1,
+          "log_shap": 0.1371
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 1.1,
-          "log_shap": 0.138
-        },
-        {
-          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.0,
-          "log_shap": 0.1278
+          "log_shap": 0.1332
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.8,
-          "log_shap": -0.0994
+          "log_shap": -0.0993
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.5,
-          "log_shap": 0.0643
+          "impact": 0.6,
+          "log_shap": 0.0712
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.4,
-          "log_shap": 0.0488
+          "log_shap": 0.0496
         }
       ]
     },
@@ -2315,45 +2315,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 16.0,
-      "pred_gbm": 13.8,
+      "pred_gbm": 14.8,
       "pred_persist": 16.0,
-      "pred_blend": 14.9,
+      "pred_blend": 15.4,
       "risk_level": "low",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 2.5,
-          "log_shap": 0.7503
+          "impact": 2.8,
+          "log_shap": 0.7805
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.4,
-          "log_shap": 0.4065
-        },
-        {
-          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.3,
-          "log_shap": -0.0927
+          "impact": 1.5,
+          "log_shap": 0.4071
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (কমিয়েছে)",
           "impact": 0.3,
-          "log_shap": -0.0912
+          "log_shap": -0.0957
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0942
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 0.3,
-          "log_shap": 0.0823
+          "log_shap": 0.0848
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0727
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 0.2,
-          "log_shap": 0.0684
-        },
-        {
-          "label": "latitude (কমিয়েছে)",
-          "impact": 0.2,
-          "log_shap": -0.0676
+          "log_shap": 0.0679
         }
       ]
     },
@@ -2365,45 +2365,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 172.0,
-      "pred_gbm": 118.0,
+      "pred_gbm": 117.4,
       "pred_persist": 172.0,
-      "pred_blend": 145.0,
+      "pred_blend": 144.7,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 35.5,
-          "log_shap": 2.2338
+          "impact": 34.9,
+          "log_shap": 2.2141
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 7.0,
-          "log_shap": 0.4407
-        },
-        {
-          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.5,
-          "log_shap": 0.2206
+          "impact": 6.9,
+          "log_shap": 0.4366
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 3.4,
-          "log_shap": 0.2148
+          "log_shap": 0.2182
+        },
+        {
+          "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
+          "impact": 3.4,
+          "log_shap": 0.2169
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.1,
-          "log_shap": 0.0697
+          "impact": 1.2,
+          "log_shap": 0.0741
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.9,
-          "log_shap": -0.0547
+          "label": "শহরাঞ্চলের হার (%) (কমিয়েছে)",
+          "impact": 0.8,
+          "log_shap": -0.0505
         },
         {
           "label": "৪ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 0.8,
-          "log_shap": 0.0488
+          "log_shap": 0.0482
         }
       ]
     },
@@ -2415,45 +2415,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 73.0,
-      "pred_gbm": 59.9,
+      "pred_gbm": 66.3,
       "pred_persist": 73.0,
-      "pred_blend": 66.4,
+      "pred_blend": 69.6,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 15.8,
-          "log_shap": 1.602
+          "impact": 17.5,
+          "log_shap": 1.6179
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 3.9,
-          "log_shap": 0.394
+          "impact": 4.2,
+          "log_shap": 0.3899
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.7,
-          "log_shap": 0.1739
+          "impact": 1.9,
+          "log_shap": 0.1721
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.3,
-          "log_shap": 0.135
+          "impact": 1.5,
+          "log_shap": 0.1433
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 0.7,
-          "log_shap": 0.0728
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.6,
-          "log_shap": -0.0642
+          "impact": 0.8,
+          "log_shap": 0.0712
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 0.7,
+          "log_shap": 0.0642
+        },
+        {
+          "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.6,
-          "log_shap": 0.0585
+          "log_shap": 0.0565
         }
       ]
     },
@@ -2465,45 +2465,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 70.0,
-      "pred_gbm": 30.2,
+      "pred_gbm": 26.7,
       "pred_persist": 70.0,
-      "pred_blend": 50.1,
+      "pred_blend": 48.3,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 8.5,
-          "log_shap": 1.6422
+          "impact": 7.4,
+          "log_shap": 1.6277
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.8,
-          "log_shap": 0.3437
+          "impact": 1.6,
+          "log_shap": 0.3428
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.0,
-          "log_shap": 0.1936
+          "impact": 0.9,
+          "log_shap": 0.1928
         },
         {
           "label": "latitude (কমিয়েছে)",
           "impact": 0.4,
-          "log_shap": -0.0861
+          "log_shap": -0.0882
+        },
+        {
+          "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
+          "impact": 0.3,
+          "log_shap": -0.0753
         },
         {
           "label": "৪ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
           "impact": 0.3,
-          "log_shap": -0.0592
-        },
-        {
-          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.3,
-          "log_shap": 0.0586
+          "log_shap": -0.0618
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (কমিয়েছে)",
           "impact": 0.3,
-          "log_shap": -0.0573
+          "log_shap": -0.06
         }
       ]
     },
@@ -2515,45 +2515,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 300.0,
-      "pred_gbm": 198.7,
+      "pred_gbm": 199.1,
       "pred_persist": 300.0,
-      "pred_blend": 249.4,
+      "pred_blend": 249.6,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 61.9,
-          "log_shap": 2.5866
+          "impact": 62.2,
+          "log_shap": 2.5912
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 10.5,
-          "log_shap": 0.4399
+          "impact": 10.2,
+          "log_shap": 0.4262
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 6.4,
-          "log_shap": 0.2662
+          "log_shap": 0.2669
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.6,
-          "log_shap": 0.1927
-        },
-        {
-          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 1.7,
-          "log_shap": 0.0731
+          "impact": 4.5,
+          "log_shap": 0.1895
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 1.7,
-          "log_shap": 0.0714
+          "impact": 1.8,
+          "log_shap": 0.0767
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 1.2,
-          "log_shap": -0.0521
+          "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
+          "impact": 1.6,
+          "log_shap": 0.0658
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.0431
         }
       ]
     },
@@ -2565,45 +2565,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 383.0,
-      "pred_gbm": 289.7,
+      "pred_gbm": 291.6,
       "pred_persist": 383.0,
-      "pred_blend": 336.4,
+      "pred_blend": 337.3,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 91.0,
-          "log_shap": 2.8327
+          "impact": 91.2,
+          "log_shap": 2.812
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 16.9,
-          "log_shap": 0.526
+          "log_shap": 0.5222
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 9.8,
-          "log_shap": 0.3041
+          "log_shap": 0.3029
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 5.8,
-          "log_shap": 0.1813
+          "impact": 5.7,
+          "log_shap": 0.1763
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 2.6,
-          "log_shap": 0.0821
+          "impact": 2.7,
+          "log_shap": 0.0829
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
           "impact": 2.3,
-          "log_shap": 0.0714
+          "log_shap": 0.0713
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "label": "latitude (বাড়িয়েছে)",
           "impact": 1.3,
-          "log_shap": -0.0411
+          "log_shap": 0.0412
         }
       ]
     },
@@ -2615,45 +2615,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 57.0,
-      "pred_gbm": 45.0,
+      "pred_gbm": 46.2,
       "pred_persist": 57.0,
-      "pred_blend": 51.0,
+      "pred_blend": 51.6,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 10.6,
-          "log_shap": 1.3649
+          "impact": 10.9,
+          "log_shap": 1.371
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.4,
-          "log_shap": 0.3115
+          "impact": 2.5,
+          "log_shap": 0.3107
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 1.2,
-          "log_shap": 0.1533
+          "log_shap": 0.1517
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.1,
-          "log_shap": 0.1416
+          "impact": 1.2,
+          "log_shap": 0.1446
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 1.0,
-          "log_shap": 0.1274
+          "log_shap": 0.1276
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.7,
-          "log_shap": -0.0952
+          "log_shap": -0.0898
         },
         {
           "label": "বিভাগীয় Stage-1 পূর্বাভাস (বাড়িয়েছে)",
           "impact": 0.5,
-          "log_shap": 0.0603
+          "log_shap": 0.0565
         }
       ]
     },
@@ -2665,45 +2665,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 293.0,
-      "pred_gbm": 248.5,
+      "pred_gbm": 241.9,
       "pred_persist": 293.0,
-      "pred_blend": 270.8,
+      "pred_blend": 267.5,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 75.1,
-          "log_shap": 2.5804
+          "impact": 73.0,
+          "log_shap": 2.5586
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 14.0,
-          "log_shap": 0.4792
+          "impact": 13.4,
+          "log_shap": 0.4695
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 7.9,
-          "log_shap": 0.2711
+          "impact": 7.7,
+          "log_shap": 0.2701
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 4.9,
-          "log_shap": 0.1685
+          "log_shap": 0.1709
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 3.3,
-          "log_shap": 0.1121
+          "impact": 3.4,
+          "log_shap": 0.118
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 2.2,
-          "log_shap": 0.0749
+          "impact": 2.1,
+          "log_shap": 0.0752
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 1.9,
-          "log_shap": 0.0655
+          "log_shap": 0.0652
         }
       ]
     },
@@ -2715,45 +2715,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 73.0,
-      "pred_gbm": 38.2,
+      "pred_gbm": 37.7,
       "pred_persist": 73.0,
-      "pred_blend": 55.6,
+      "pred_blend": 55.3,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 10.3,
-          "log_shap": 1.6184
+          "impact": 10.1,
+          "log_shap": 1.6044
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 2.0,
-          "log_shap": 0.3117
+          "log_shap": 0.3118
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 1.1,
-          "log_shap": 0.171
+          "log_shap": 0.1718
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.0,
-          "log_shap": 0.1511
+          "impact": 0.9,
+          "log_shap": 0.1495
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
           "impact": 0.8,
-          "log_shap": -0.1293
+          "log_shap": -0.1296
         },
         {
           "label": "log_area (কমিয়েছে)",
           "impact": 0.7,
-          "log_shap": -0.1136
+          "log_shap": -0.117
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 0.3,
-          "log_shap": 0.0525
+          "log_shap": 0.0535
         }
       ]
     },
@@ -2765,45 +2765,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 194.0,
-      "pred_gbm": 117.5,
+      "pred_gbm": 119.3,
       "pred_persist": 194.0,
-      "pred_blend": 155.8,
+      "pred_blend": 156.7,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 36.9,
-          "log_shap": 2.4004
+          "impact": 37.1,
+          "log_shap": 2.3934
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 6.5,
-          "log_shap": 0.4253
+          "log_shap": 0.4217
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 3.8,
-          "log_shap": 0.2454
+          "log_shap": 0.2456
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.4,
-          "log_shap": 0.1568
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 1.0,
-          "log_shap": -0.0648
+          "impact": 2.5,
+          "log_shap": 0.1636
         },
         {
           "label": "latitude (কমিয়েছে)",
           "impact": 0.9,
-          "log_shap": -0.0595
+          "log_shap": -0.0582
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 0.9,
-          "log_shap": 0.0557
+          "log_shap": 0.0559
+        },
+        {
+          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
+          "impact": 0.7,
+          "log_shap": -0.0462
         }
       ]
     },
@@ -2815,45 +2815,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 116.0,
-      "pred_gbm": 80.0,
+      "pred_gbm": 90.6,
       "pred_persist": 116.0,
-      "pred_blend": 98.0,
-      "risk_level": "medium",
+      "pred_blend": 103.3,
+      "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 23.3,
-          "log_shap": 1.9522
+          "impact": 26.7,
+          "log_shap": 1.98
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.9,
-          "log_shap": 0.4113
+          "impact": 5.4,
+          "log_shap": 0.4017
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 2.5,
-          "log_shap": 0.2072
+          "impact": 2.8,
+          "log_shap": 0.2102
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.1,
-          "log_shap": 0.1725
+          "impact": 2.4,
+          "log_shap": 0.1744
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.0,
+          "log_shap": 0.0743
+        },
+        {
+          "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.8,
-          "log_shap": 0.0708
+          "log_shap": 0.0563
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.7,
-          "log_shap": -0.0582
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.7,
-          "log_shap": -0.0562
+          "log_shap": -0.0543
         }
       ]
     },
@@ -2865,45 +2865,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 60.0,
-      "pred_gbm": 36.3,
+      "pred_gbm": 36.9,
       "pred_persist": 60.0,
-      "pred_blend": 48.1,
+      "pred_blend": 48.5,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 9.0,
-          "log_shap": 1.4256
+          "impact": 9.2,
+          "log_shap": 1.4022
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.2,
-          "log_shap": 0.1859
+          "impact": 1.4,
+          "log_shap": 0.2082
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 1.0,
-          "log_shap": 0.1588
+          "log_shap": 0.1596
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 1.0,
-          "log_shap": 0.1503
+          "log_shap": 0.1504
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
-          "impact": 0.9,
-          "log_shap": 0.1393
+          "impact": 0.8,
+          "log_shap": 0.1263
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.5,
-          "log_shap": -0.0839
+          "log_shap": -0.0824
         },
         {
           "label": "বিভাগীয় Stage-1 পূর্বাভাস (বাড়িয়েছে)",
-          "impact": 0.5,
-          "log_shap": 0.0764
+          "impact": 0.4,
+          "log_shap": 0.0607
         }
       ]
     },
@@ -2915,45 +2915,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 56.0,
-      "pred_gbm": 38.7,
+      "pred_gbm": 35.9,
       "pred_persist": 56.0,
-      "pred_blend": 47.4,
+      "pred_blend": 45.9,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 9.9,
-          "log_shap": 1.3852
+          "impact": 9.2,
+          "log_shap": 1.3682
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 2.2,
-          "log_shap": 0.3116
+          "impact": 2.1,
+          "log_shap": 0.307
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 0.9,
-          "log_shap": 0.1296
+          "impact": 0.8,
+          "log_shap": 0.1251
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 0.9,
-          "log_shap": 0.1204
+          "impact": 0.8,
+          "log_shap": 0.1194
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.6,
-          "log_shap": -0.0853
+          "log_shap": -0.0878
         },
         {
-          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
-          "impact": 0.3,
-          "log_shap": 0.0465
+          "label": "২ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.0629
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 0.3,
-          "log_shap": 0.0444
+          "log_shap": 0.0465
         }
       ]
     },
@@ -2965,45 +2965,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 226.0,
-      "pred_gbm": 184.6,
+      "pred_gbm": 182.1,
       "pred_persist": 226.0,
-      "pred_blend": 205.3,
+      "pred_blend": 204.0,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 57.0,
-          "log_shap": 2.4818
+          "impact": 56.0,
+          "log_shap": 2.4641
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 9.6,
-          "log_shap": 0.4156
+          "impact": 9.3,
+          "log_shap": 0.4072
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 5.7,
-          "log_shap": 0.2484
+          "log_shap": 0.2497
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.2,
-          "log_shap": 0.1814
+          "impact": 4.3,
+          "log_shap": 0.187
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 1.6,
-          "log_shap": 0.07
+          "log_shap": 0.0695
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 1.3,
-          "log_shap": 0.0554
+          "log_shap": 0.058
         },
         {
           "label": "বিভাগের ২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 1.3,
-          "log_shap": 0.0553
+          "impact": 1.2,
+          "log_shap": 0.0546
         }
       ]
     },
@@ -3015,45 +3015,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 20.0,
-      "pred_gbm": 9.3,
+      "pred_gbm": 10.1,
       "pred_persist": 20.0,
-      "pred_blend": 14.7,
+      "pred_blend": 15.0,
       "risk_level": "low",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 1.7,
-          "log_shap": 0.6562
+          "impact": 2.0,
+          "log_shap": 0.6852
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.6,
-          "log_shap": 0.2242
+          "log_shap": 0.2228
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
           "impact": 0.3,
-          "log_shap": -0.0987
+          "log_shap": -0.0905
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.2,
-          "log_shap": 0.0919
+          "log_shap": 0.0867
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 0.2,
-          "log_shap": 0.066
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.1,
-          "log_shap": -0.0563
+          "log_shap": 0.0675
         },
         {
           "label": "শহরাঞ্চলের হার (%) (কমিয়েছে)",
+          "impact": 0.2,
+          "log_shap": -0.0586
+        },
+        {
+          "label": "latitude (কমিয়েছে)",
           "impact": 0.1,
-          "log_shap": -0.0527
+          "log_shap": -0.0483
         }
       ]
     },
@@ -3065,45 +3065,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 45.0,
-      "pred_gbm": 31.0,
+      "pred_gbm": 31.8,
       "pred_persist": 45.0,
-      "pred_blend": 38.0,
+      "pred_blend": 38.4,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 8.0,
-          "log_shap": 1.2822
+          "impact": 7.9,
+          "log_shap": 1.2595
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 2.0,
-          "log_shap": 0.3273
+          "log_shap": 0.3218
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 0.9,
-          "log_shap": 0.1433
+          "impact": 0.8,
+          "log_shap": 0.1328
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.7,
-          "log_shap": 0.1044
+          "log_shap": 0.1052
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.6,
-          "log_shap": -0.0926
+          "impact": 0.5,
+          "log_shap": -0.0876
+        },
+        {
+          "label": "২ সপ্তাহ আগের গড় তাপমাত্রা (কমিয়েছে)",
+          "impact": 0.4,
+          "log_shap": -0.063
         },
         {
           "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
           "impact": 0.3,
-          "log_shap": 0.0534
-        },
-        {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 0.2,
-          "log_shap": -0.035
+          "log_shap": 0.0545
         }
       ]
     },
@@ -3115,45 +3115,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 313.0,
-      "pred_gbm": 176.9,
+      "pred_gbm": 181.5,
       "pred_persist": 313.0,
-      "pred_blend": 244.9,
+      "pred_blend": 247.2,
       "risk_level": "high",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 52.1,
-          "log_shap": 2.5099
+          "impact": 53.2,
+          "log_shap": 2.4969
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 8.7,
-          "log_shap": 0.4173
+          "impact": 8.9,
+          "log_shap": 0.4161
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
-          "impact": 5.1,
-          "log_shap": 0.2454
+          "impact": 5.3,
+          "log_shap": 0.2475
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 4.3,
-          "log_shap": 0.2057
+          "impact": 4.4,
+          "log_shap": 0.2069
         },
         {
           "label": "৩ বছরের গড় কেস (বাড়িয়েছে)",
-          "impact": 2.1,
-          "log_shap": 0.0992
+          "impact": 2.2,
+          "log_shap": 0.103
         },
         {
           "label": "বিভাগের গত সপ্তাহের কেস (বাড়িয়েছে)",
           "impact": 2.0,
-          "log_shap": 0.0963
+          "log_shap": 0.0933
         },
         {
-          "label": "২ সপ্তাহ আগের বৃষ্টি (Open-Meteo) (কমিয়েছে)",
-          "impact": 1.4,
-          "log_shap": -0.0697
+          "label": "২ সপ্তাহ আগের কেসের মাত্রা (বাড়িয়েছে)",
+          "impact": 1.5,
+          "log_shap": 0.0719
         }
       ]
     },
@@ -3165,45 +3165,45 @@
       "week_start": "2026-11-16",
       "actual_week": "2026-11-09",
       "actual_cases": 30.0,
-      "pred_gbm": 16.5,
+      "pred_gbm": 16.0,
       "pred_persist": 30.0,
-      "pred_blend": 23.3,
+      "pred_blend": 23.0,
       "risk_level": "medium",
       "reasons": [
         {
           "label": "গত সপ্তাহের আসল কেস (cases_lag1) (বাড়িয়েছে)",
-          "impact": 3.9,
-          "log_shap": 0.9591
+          "impact": 3.7,
+          "log_shap": 0.9503
         },
         {
           "label": "২ সপ্তাহ আগের কেস (বাড়িয়েছে)",
-          "impact": 0.9,
-          "log_shap": 0.2189
+          "impact": 0.8,
+          "log_shap": 0.2135
         },
         {
           "label": "৪ সপ্তাহ আগের কেস (বাড়িয়েছে)",
           "impact": 0.5,
-          "log_shap": 0.1314
+          "log_shap": 0.135
         },
         {
           "label": "গত সপ্তাহের কেসের মাত্রা (log_cases_lag1) (বাড়িয়েছে)",
           "impact": 0.4,
-          "log_shap": 0.1076
+          "log_shap": 0.1055
         },
         {
           "label": "জাতীয় Stage-1 পূর্বাভাস (কমিয়েছে)",
-          "impact": 0.4,
-          "log_shap": -0.0897
+          "impact": 0.3,
+          "log_shap": -0.0889
         },
         {
           "label": "latitude (কমিয়েছে)",
           "impact": 0.3,
-          "log_shap": -0.0712
+          "log_shap": -0.0724
         },
         {
           "label": "জেলার জনসংখ্যা (log_pop) (কমিয়েছে)",
           "impact": 0.2,
-          "log_shap": -0.039
+          "log_shap": -0.043
         }
       ]
     }
